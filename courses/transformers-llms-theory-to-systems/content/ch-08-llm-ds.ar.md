@@ -256,7 +256,7 @@ class ModernTransformerBlock(nn.Module):
 
 **العرض**: التدرجات تتلاشى، النموذج لا يتعلم بعد الطبقة الخامسة.
 
-**الحل**: `x = x + sublayer(x)`، دائمًا.
+**الحل**: $x = x + sublayer(x)$، دائمًا.
 
 ### 3. حساب RMSNorm في FP16
 

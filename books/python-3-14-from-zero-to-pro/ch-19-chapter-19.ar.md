@@ -201,7 +201,7 @@ def list_tasks(skip: int = 0, limit: int = 10) -> dict[str, int]:
 {"skip": 5, "limit": 20}
 ```
 
-وإن لم تُحدد القيم: `http://127.0.0.1:8000/tasks` تستخدم القيم الافتراضية `skip=0, limit=10`.
+وإن لم تُحدد القيم: `http://127.0.0.1:8000/tasks` تستخدم القيم الافتراضية $skip=0, limit=10$.
 
 ### معاملات استعلام اختيارية
 
@@ -215,7 +215,7 @@ def search_tasks(keyword: str | None = None) -> dict[str, str | None]:
 
 > 🔄 **مقارنة: Path مقابل Query Parameters**
 > - **Path**: جزء من «هوية» المورد نفسه (`/tasks/5` → المهمة رقم 5 تحديدًا).
-> - **Query**: خيارات إضافية لتصفية أو تعديل الطلب (`/tasks?status=done` → كل المهام المنجزة).
+> - **Query**: خيارات إضافية لتصفية أو تعديل الطلب ($/tasks?status=done$ → كل المهام المنجزة).
 
 ---
 

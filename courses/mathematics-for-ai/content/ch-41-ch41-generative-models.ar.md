@@ -2020,7 +2020,7 @@ $$ \mathrm{FID}=\|\mu_r-\mu_g\|^2+\mathrm{Tr}\!\left(\Sigma_r+\Sigma_g-2(\Sigma_
 
 **الخطوة 1 (افتراض غوسيّ):** ميزات ⁦Inception⁩ لتوزيعيّ البيانات تُقرّب $\mathcal N(\mu,\Sigma)$ ⇒ ⁦Fréchet⁩ = (41.9). ∎
 
-**الخطوة 2 (⁦IS⁩):** $p(y\mid x)$ حادّ (جودة) و$p(y)$ متّسع (تنوّع) $\Rightarrow ⁦KL⁩$ كبير $\Rightarrow ⁦IS⁩$ كبير. ∎
+**الخطوة 2 (⁦IS⁩):** $p(y\mid x)$ حادّ (جودة) و$p(y)$ متّسع (تنوّع) $\Rightarrow ⁦\mathrm{KL}⁩$ كبير $\Rightarrow ⁦IS⁩$ كبير. ∎
 
 **الخطوة 3 (⁦NLL⁩):** للنماذج ذات الاحتمال الصريح نُقدّر $\log p(x)$ بأخذ عيّنات مهمّة. ∎
 

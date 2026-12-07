@@ -60,7 +60,7 @@ def generate_code(description: str, language: str = "Python") -> str:
     return response.choices[0].message.content
 ````
 
-> **نصيحة**: `temperature=0` للكود. تريد **حلًا واحدًا محددًا**، وليس إبداعًا. الإبداع في الكود = أخطاء.
+> **نصيحة**: $temperature=0$ للكود. تريد **حلًا واحدًا محددًا**، وليس إبداعًا. الإبداع في الكود = أخطاء.
 
 ### 45.2.2 Prompt مع سياق
 

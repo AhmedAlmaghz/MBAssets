@@ -125,7 +125,7 @@ def pairwise_judge_with_position_swap(judge_client, question, response_a, respon
 | **Position Bias** | تفضيل الإجابة المعروضة أولاً | تبديل الترتيب وتشغيل مرتين (أعلاه) |
 | **Verbosity Bias** | تفضيل الإجابات الأطول حتى لو لم تكن أفضل | إضافة تعليمة صريحة "لا تُفضّل الطول"، أو تطبيع بالطول |
 | **Self-Enhancement Bias** | النموذج يُفضّل أسلوب إجاباته الخاصة | استخدام حكم من عائلة نماذج مختلفة عن النماذج المُقيَّمة |
-| **Self-Consistency منخفض** | نفس المدخل يُعطي أحكامًا مختلفة بين مرات التشغيل | `temperature=0.0` + تشغيل متعدد وأخذ الأغلبية (majority voting) |
+| **Self-Consistency منخفض** | نفس المدخل يُعطي أحكامًا مختلفة بين مرات التشغيل | $temperature=0.0$ + تشغيل متعدد وأخذ الأغلبية (majority voting) |
 
 ```python
 def robust_judge_evaluation(judge_client, question, response, num_votes=3):
@@ -157,7 +157,7 @@ $$
 R_A' = R_A + K \cdot (S_A - E_A)
 $$
 
-حيث $R_A, R_B$ تصنيفا النموذجين، $E_A$ الاحتمال المتوقع لفوز أ، $S_A \in \{0, 0.5, 1\}$ نتيجة المقارنة الفعلية، و $K$ معامل التحديث.
+حيث $R_A, R_B$ تصنيفا النموذجين، $E_A$ الاحتمال المتوقع لفوز أ، $S_A \in \{0, 0.5, 1\}$ نتيجة المقارنة الفعلية، و \$K\$ معامل التحديث.
 
 ```python
 def update_elo_ratings(rating_a: float, rating_b: float, outcome_a: float, k_factor=32):

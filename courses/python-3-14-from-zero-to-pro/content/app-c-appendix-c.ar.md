@@ -329,8 +329,8 @@ class Circle:
 | `__init__` | إنشاء الكائن |
 | `__str__` | `print(obj)` / `str(obj)` |
 | `__repr__` | التمثيل التقني (في Shell) |
-| `__eq__` | `obj1 == obj2` |
-| `__lt__` | `obj1 < obj2` |
+| `__eq__` | $obj1 == obj2$ |
+| `__lt__` | $obj1 < obj2$ |
 | `__len__` | `len(obj)` |
 | `__getitem__` | `obj[key]` |
 | `__iter__` | استخدام الكائن في حلقة `for` |

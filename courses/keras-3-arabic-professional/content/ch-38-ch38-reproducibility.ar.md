@@ -147,7 +147,7 @@ test_model_predicts_range()
 
 **الخطوة 1 — البذرة.** `keras.utils.set_random_seed(42)` في أوّل سطر.
 
-**الخطوة 2 — البيئة.** `pip freeze > requirements.lock.txt` بعد أول تثبيت ناجح.
+**الخطوة 2 — البيئة.** $pip freeze > requirements.lock.txt$ بعد أول تثبيت ناجح.
 
 **الخطوة 3 — البيانات.** تقسيم ثابت (بلا عشوائيّة)، ونسخة مُجزّأة بمعرّف إصدار.
 

@@ -415,7 +415,7 @@ batch = tokenizer(texts, padding=True, truncation=True, return_tensors="pt")
 
 **الحل**: طبّق التطبيع **قبل** التقسيم، وبشكل متسق.
 
-### 5. عدم اختبار `decode(encode(text)) == text`
+### 5. عدم اختبار $decode(encode(text)) == text$
 
 **العرض**: بعض الأحرف تُفقد أو تتغير دون أن تدري.
 

@@ -1,7 +1,7 @@
 {
   "schema": "maghzbook.assets",
   "version": 1,
-  "generatedAt": "2026-12-07T15:41:20+00:00",
+  "generatedAt": "2026-12-07T23:10:40+00:00",
   "host": {
     "owner": "AhmedAlmaghz",
     "repo": "MBAssets",
@@ -61,13 +61,13 @@
         "book": 37011,
         "sample": 2044581,
         "archive": 3737651,
-        "course": 911984,
+        "course": 912343,
         "landing": 31615
       },
       "sha256": {
-        "book": "0be465bd19d55026d5b66ce760c02a4bfafe1eb88dc1156eef5d9f0cd902599a",
+        "book": "4806d661a88841f9fe3ce90a5fdf74969647b10bea4d95388c2d98882d17ebe6",
         "sample": "9ef1de3e94ffe168c53ad2c063475c99acc601d3bab23d42acd82bfd5a91e050",
-        "course": "14d2cb6e7481fb4562628b878d21fe7d39db40dd9e678ce120e4bf8bc431541a",
+        "course": "e7ab69c36184f8a8bd32d2d0acfd2b8dfd0fd23629ceb676a6695f0e27e7815d",
         "landing": "cca269ffa1d5d84438b31b854b87aadb90455a80e7a693dd47301a6d721bb0b8"
       }
     },
@@ -109,13 +109,13 @@
         "book": 36809,
         "sample": 2356734,
         "archive": 7022025,
-        "course": 1189671,
+        "course": 1189669,
         "landing": 28690
       },
       "sha256": {
-        "book": "624760ca97e0f403c3d795b48f374ee613488b9ac2a158b3c853f9105973f3b7",
+        "book": "c6ef60e08cec2bae76e2d38ca4a08321388136ad7f392789e8e924db500cddeb",
         "sample": "d8fea8c60065dcce5cf704cfcb0faa38c8e046d8d6ee774b433b3ac109be8022",
-        "course": "fe7d8bf9456519508b25982bddc93f4beeb8ae09041d58b25561a42d7184e9ba",
+        "course": "cb9841efafc8571076dfe103112aec2746e68864e0914eb46c254ea4dc72ca0e",
         "landing": "e78c4ef164774ea1e6c5b27355288513d917d8e702814e4bf3cd8d11aed43bab"
       }
     },
@@ -158,13 +158,13 @@
         "book": 41271,
         "sample": 3814641,
         "archive": 7961173,
-        "course": 885932,
+        "course": 885951,
         "landing": 32452
       },
       "sha256": {
-        "book": "1d5cad597fcd9a81b42f46552239670101015f0a82e524793fc3ca8534e762a5",
+        "book": "988a97faccd1ed12d3259f36124d83974386a27bb78f208de2d0f8b0ed21fd7c",
         "sample": "34b7ae25536e80faf2c3b2cf3002292ca8cbaf45fff88edd6fc1b640e060951c",
-        "course": "7a91e57efb199f9f2bd3d31591f047955dcc501d0baed646e64f9d8e11a065c4",
+        "course": "ca7eafb3d22517ed182684a1104fe4bb5eddc1c49ca10cf433affc2ae43fecb6",
         "landing": "e8c95f7431d5339df7c5001436c3f9b3fd30f516a21eaba7b47e1d569dc3b128"
       }
     },
@@ -207,13 +207,13 @@
         "book": 36386,
         "sample": 7376306,
         "archive": 12920629,
-        "course": 517589,
+        "course": 517641,
         "landing": 32018
       },
       "sha256": {
-        "book": "1adc08138c342c61f2cfd440aaad1911091b8c6689c03a158def29472ad3cd79",
+        "book": "b9eac1f10d274dfa81af8ca20c8fa061523e23c13ae8ff7febe708e89d374635",
         "sample": "30125f0800dc42a84e1ec7dcb32fdc9477d6b98d0e827dd103f70a257d8d2c6e",
-        "course": "10f68d2f630751b9ac11207ad48f8a29c569a2ab91a23f39897dff2516819049",
+        "course": "3104ecb647b8ea903b9a654d88a4c1efac0ba4c4377cad14b55fd7f7c048f064",
         "landing": "67673bda67ca471a420e46e5a69eedd17f16dc11a7e63a8ed0db4ff0a5c552de"
       }
     },
@@ -256,13 +256,13 @@
         "book": 40460,
         "sample": 15071826,
         "archive": 14435399,
-        "course": 1041046,
+        "course": 1041333,
         "landing": 36188
       },
       "sha256": {
-        "book": "cfe4a1e631f087dcac9dba158df193fbb32907a1aa845fde16e66692d07917a6",
+        "book": "61d90d6b0f26757abd25d4d93319f51acc44f89b9abf21799c214e1f53f852d4",
         "sample": "907c871ee6ab39835a025381f48f8fee27440640902e9a683ae1bc343b8fb53b",
-        "course": "e9438dfe41cdf10b46de6cafcbe78aac05b334408edece9bea0d5368cb6393df",
+        "course": "0dea306aa05352bb110cf3f290099819257901dfd3816e7c7f90675ae5914499",
         "landing": "3df26f1478cfc06cf0ebca3fcc306097c959d6ef4cd2aa3c73277a642d0e5465"
       }
     },
@@ -305,13 +305,13 @@
         "book": 51884,
         "sample": 6790419,
         "archive": 16565674,
-        "course": 7400651,
+        "course": 7404627,
         "landing": 35600
       },
       "sha256": {
-        "book": "dd15d5c7b13c0dd8033b51859291761febede3295d7d562322098c96c6506729",
+        "book": "6346c38b1e0cc4a9a4d59efe0db833e9f5a22fdb2cb442bae0b81b13262b2017",
         "sample": "6c4d965758c7f5038e509d8a4c56e89ab580f2979ba5250902bd77d373964208",
-        "course": "2bdac57553939ebc75dbc89680fdea911ec29801ac19f369237d411755d37a47",
+        "course": "db7a75ad9714316348e8538d903fb2c10eae274bd8673fc8566028cc9ce51bcf",
         "landing": "86af5662435f44fbf74d99faa8bd299b8ee36e721c5dd7a05a77df468e4042ea"
       }
     },
@@ -354,13 +354,13 @@
         "book": 53136,
         "sample": 4290001,
         "archive": 15484777,
-        "course": 1933894,
+        "course": 1934089,
         "landing": 41272
       },
       "sha256": {
-        "book": "17433b8416225347cdc3a467cffa1ba63ea804b9ae83310cfa80c6344cb25270",
+        "book": "d6ba2193638a587cd18937cd76d1ad54ff1b53cef6bdd062b77f125d24361326",
         "sample": "409e2d824efda3d21c3cb6c956df1233ffd0d5208a85224e6ac8f2722061b154",
-        "course": "28d82973fc020f590a24fcc3d8bc073efc6f10d83a2f66a397bdc4edf557f5e5",
+        "course": "902f2582014134c101767ed073dd07b6606af1a5f2f9dc1ec4e86852d6e85e38",
         "landing": "bf469dd14f0dcd466ef4a2bd1be02e72f4a30cfc79e0cd50fb7dc971c15d08eb"
       }
     },
@@ -403,13 +403,13 @@
         "book": 48563,
         "sample": 6879584,
         "archive": 21181378,
-        "course": 1557426,
+        "course": 1557545,
         "landing": 39278
       },
       "sha256": {
-        "book": "fdf6afeb2492e1f8ad41a6fda0cf20d9670e967f68ff93d9bb9a0d30d78b65d4",
+        "book": "4b0b92127106d49c9f77e77a778510107dfca3809c7b78154ac191bd7ea809e1",
         "sample": "1b748067c4bb585b8eca3910bc50165517ba6f4bbbee3b296bd4a0a49da1bb35",
-        "course": "2b045ad0c18453413dff727479b08cd928934b5bb68e7692de22e1594e50d5df",
+        "course": "4c68cbe0886da5c675f28ce12851538b5bb47869d9b94ee4f5aafc86c98e4219",
         "landing": "e15ae4f1894e5293b1b936d62e443b972c2648af1690a3b5b74ede2abbfe355b"
       }
     },
@@ -452,13 +452,13 @@
         "book": 52079,
         "sample": 9490370,
         "archive": 24179279,
-        "course": 3398526,
+        "course": 3398857,
         "landing": 42662
       },
       "sha256": {
-        "book": "c01270d59d1f0ae4113092faa2314b59fc470cc3962a149104c8f0ce711781b3",
+        "book": "2d22dc8e887a62517b19f5094a53c5070fd7f47239543caf36b21839447dc22c",
         "sample": "93412ad2037424b7f01e98845984c06712fa74715ca4f197112bdb8f5fca7656",
-        "course": "7982d8e687e1cf486e09eefca58d2ba547392c88a2ee61deeb6e8ea62bbda93c",
+        "course": "9bf9d6965032cb989fc29eabba800e6f1a54524aa16ca67db727d615debc2812",
         "landing": "f844d98cde54830a234bff691341dfab75926fe8c80ab201c9e870c4ee68b9e8"
       }
     },
@@ -501,13 +501,13 @@
         "book": 25787,
         "sample": 7465711,
         "archive": 8350763,
-        "course": 355066,
+        "course": 355085,
         "landing": 29279
       },
       "sha256": {
-        "book": "97ddc2362df6aa0346423bf2865d13946a36e0c0d8ccbffff876c66d68bca078",
+        "book": "4e3ba138068c7e6fcb4d925cd323e0497a6b06433e59307645e7eabfb659e13d",
         "sample": "70538e4e18aa60a48dab9b04dbe92bb05c2d629ca432a3ebe330e92d06b5ba82",
-        "course": "4bc7236fe99474912391169a9eb4cf76c58a274d4661ef0b2d88daa08332f80f",
+        "course": "9cec1fdc4a945f44b3264cb59b2538bcfe479908067ffe1d10a271bb5a9350da",
         "landing": "c96f1a81e544a39f96630e6460f1aa7b1adeb3b0f5063ced00f4d30180ced8f5"
       }
     },
@@ -549,13 +549,13 @@
         "book": 30766,
         "sample": 12656118,
         "archive": 16679569,
-        "course": 1247258,
+        "course": 1247281,
         "landing": 31645
       },
       "sha256": {
-        "book": "5926834763ff2a498b5d7926fd0b58fe6001357bc8dd029231ea3a7061acf489",
+        "book": "1ed21f83d433393c71cb109472ff2b0a89cf56f091a2aa089fed6f4a6824b7a3",
         "sample": "fdeea0a588dfd707908eb28282fc7f027cd9bc95f800d976f0867079c265a16f",
-        "course": "2e6d05d6c5994af674d1c27923113c9257e0ff677c682664610a9336cc1e60d8",
+        "course": "32be6c9c24c331483a44def73a50c83bc33170d52ffb3cff7907d608c8554bbc",
         "landing": "5a42e511b28591f19342636348d707d0237a7f5559c38d6385e7275812cbea3f"
       }
     },
@@ -598,13 +598,13 @@
         "book": 38077,
         "sample": 12430205,
         "archive": 15192474,
-        "course": 1024946,
+        "course": 1025716,
         "landing": 32005
       },
       "sha256": {
-        "book": "54a5b1c6c3a4a276f4244657893702c17ee4ea3e4bf1e1bdcbad065253b1cda6",
+        "book": "8b58349ddf3ae55f2a91200ae8bedbc8be3b28f91e71ee628d1f0e63ac844da2",
         "sample": "38cf97407a230f6c3f4a97f0f8f49040d2dc526fea445516754ececa40272d9e",
-        "course": "b00c884d9190288402cc7b6656d59f543ef103c185d9aa000e85aedfbe758476",
+        "course": "199a06f6b70f07e805f0976136317c61649e201b8d031b8f5755789a97f3b614",
         "landing": "031086ea05b4da1b196c73bbd7a5ee96a0c532666b7e425b9073309eff3c4be6"
       }
     },
@@ -647,13 +647,13 @@
         "book": 66051,
         "sample": 14055222,
         "archive": 43044657,
-        "course": 2507570,
+        "course": 2508072,
         "landing": 47448
       },
       "sha256": {
-        "book": "fd8e4d7e07b4e291624c55878e91dbe711b1d91c0cfe8e123dc878635238d748",
+        "book": "36fe2ea786a70134789da50737bb4b732210a045517192a4692afb1aad1e392c",
         "sample": "506cbb0a1445102d9ebe48a029ed735c0755c59e6be531c81eb99027deb7fc6b",
-        "course": "7a48d08c4cfd94e9a04a23f4be5d8c969eb814664cbd9803845b6dbd428e84e8",
+        "course": "727027f3df15039e1957bdf6a8bca505aa1c66560cc55a9fac4590667c2ab497",
         "landing": "7a34c2d7b84cd0e6597ddb21ed71f75144903db40d0495fcf1de6c513dd19ceb"
       }
     },
@@ -696,13 +696,13 @@
         "book": 28753,
         "sample": 5949048,
         "archive": 7802405,
-        "course": 618923,
+        "course": 619084,
         "landing": 31202
       },
       "sha256": {
-        "book": "33cc547f55ef89f4c4248310d49efeee6f70e6fac5ff0630252568e446d119e2",
+        "book": "fc84c94b80ebf57938e7cfcd740ca8ee4ec356c2070b5fc46d99083bbac10295",
         "sample": "120cda98907ce605b9a67d7af76ca9a27b857a1f99f3183a93b361caec5318ac",
-        "course": "d35d605e6823f9c45c84d33de37bb300f1f1a2ec23fc3ddb25bc9a8374715d4f",
+        "course": "a6d8e359cbf70f265b625c858885bfac3034a264fae2db1607c080859f0e7b1b",
         "landing": "dce8398de064607d65f952d274ff11c6cbe3cc7c915e3080265b995979b36ac6"
       }
     },
@@ -746,13 +746,13 @@
         "book": 49918,
         "sample": 11145486,
         "archive": 18944296,
-        "course": 1975247,
+        "course": 1989070,
         "landing": 31347
       },
       "sha256": {
-        "book": "20dd54bc8a8ad15f3e2962b0156a3b44e2b03eea631d45f71c5d7e3aaf4b64d8",
+        "book": "5e37c2a14aa00684f01a4f4e7bdb6a8c0e0d01e79a10070792dcce20d6df43f4",
         "sample": "163e075b68c10cafa7116fc0778d0337b5adc444a1f741dc288fdb951eb1a456",
-        "course": "92f6234c2628ed6dd4f34b888a012b5e4fc28e8ff7a83a94ad2fba761013435e",
+        "course": "76cc4f4392421b8aaa968c11846fd343be5171f3c5a29af5c94bcfb436003909",
         "landing": "79566b80784dc1aeaa51f1aca1640f8896d36417b1cd65b1c9b8e1980579cc3c"
       }
     },
@@ -796,13 +796,13 @@
         "book": 30648,
         "sample": 2456444,
         "archive": 5191375,
-        "course": 713059,
+        "course": 713691,
         "landing": 28288
       },
       "sha256": {
-        "book": "73a0192b146b9876bc0092461f38955b2eba94102f1ec61cc48d3e57d333f8f3",
+        "book": "fc350e843ab609c1fe06d654abffbe4ab39a964dea3526521b7545a302f88cf1",
         "sample": "14324cb8fbcce6b05cf72e3ceee9cc8e8f087f3321aa6c82496f9e63295b629f",
-        "course": "4cf01bc4f3fbf7e26777ec789004551f3052ed3edf446f27d1c6dccf2b79bb0f",
+        "course": "366eff79977d58bd55f0064af450f195efb4935fb56e1461f115adf76ed96614",
         "landing": "7d68662a5b0180e743d52ec1014129c71f5a0d8150929f6f197cdfa9ba849221"
       }
     },
@@ -846,13 +846,13 @@
         "book": 32518,
         "sample": 3046303,
         "archive": 4226142,
-        "course": 863897,
+        "course": 864189,
         "landing": 28408
       },
       "sha256": {
-        "book": "e65f59f39d970c045a54a1c3938f2876073d87c032dea71f74024cbd9b3e34a3",
+        "book": "db5a248b85d1dc8972d568984be20e6b6d850db0a0f8c10f8f2506bb53ac338a",
         "sample": "a8a1596df5267ff1a3587c32d8cd4c450073bebe864ce0da33c19aa1682cbf6b",
-        "course": "569a2ea94663ee94baf623cc6cc0cb7654fac578cdbc7357f47b144cc7a7cab8",
+        "course": "b5d0a4f81bf68de6a35affa8f252418d789c7ec37f28f1d70cc461361d917261",
         "landing": "0b0a336fa7aaaec052c7a2bac9888f065a8ee6086bbb4e6f788b157976c97b36"
       }
     },
@@ -896,13 +896,13 @@
         "book": 50143,
         "sample": 17354896,
         "archive": 44163791,
-        "course": 4763271,
+        "course": 4764594,
         "landing": 32083
       },
       "sha256": {
-        "book": "843b411367268ea12724021f2aa00014e6efceea44ea628ce03082ab1386cec9",
+        "book": "21fdad54259556c9682d72e69f4321ba5593f808efefd16e565f7d8c5af98f38",
         "sample": "cbf472dc82734759957bc727e87a98687a6ea24580f127a33dc8d8c7fd7fbbc2",
-        "course": "41c2306211fe1c16f035b1f1f1e7332e87aa3c2b26b93fafc3a1a314f478b33c",
+        "course": "f94d9498b8087a614c656ead5599301d45ab33f169e62023053ab1f07425e507",
         "landing": "9308752155a95fb0249c754ba93d9f8de63f5645db7a81f82a4b432b06ab5d44"
       }
     }

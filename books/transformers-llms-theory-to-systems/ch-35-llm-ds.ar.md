@@ -14,11 +14,11 @@
 
 **Perplexity (PPL)** هي الأس **للخسارة** (Cross-Entropy) في نمذجة اللغة:
 
-$PPL = \exp( -1/N \Sigma_{i=1}^{N} \log P_{\theta}(w_{i} | w_{<i}) )$
+PPL = exp( -1/N Σᵢ₌₁ᴺ log P_(θ)(wᵢ | $w_{<i}$) )
 
-حيث N عدد الرموز، و$P_{\theta}(w_{i} | w_{<i})$ هو احتمال الرمز i وفقًا للنموذج.
+حيث N عدد الرموز، وP_(θ)(wᵢ | $w_{<i}$) هو احتمال الرمز i وفقًا للنموذج.
 
-**التفسير**: PPL هي “عدد الخيارات التي يحتار بينها النموذج” في المتوسط. إذا كانت PPL = 50، فالنموذج “محتار” بين 50 رمزًا في المتوسط. إذا كانت PPL = 10، فهو أكثر ثقة.
+**التفسير**: PPL هي “عدد الخيارات التي يحتار بينها النموذج” في المتوسط. إذا كانت $\mathrm{PPL} = 50$، فالنموذج “محتار” بين 50 رمزًا في المتوسط. إذا كانت $\mathrm{PPL} = 10$، فهو أكثر ثقة.
 
 ### 35.1.2 كود: حساب Perplexity
 
@@ -170,7 +170,7 @@ def plot_confusion_matrix(y_true, y_pred, labels=None, title="Confusion Matrix")
 
 **BLEU** (Bilingual Evaluation Understudy) تقيس تشابه الترجمة المولدة مع ترجمة مرجعية، بناءً على **n-grams**:
 
-$BLEU = BP \cdot \exp( \Sigma_{n=1}^{N} w_{n} \log p_{n} )$
+$\mathrm{BLEU} = BP \cdot \exp( \Sigma_{n=1}^{N} w_{n} \log p_{n} )$
 
 حيث:
 

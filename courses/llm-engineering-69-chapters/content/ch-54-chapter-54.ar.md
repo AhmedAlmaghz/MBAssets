@@ -55,13 +55,13 @@
 في التطبيق العملي الحديث، نحسب أيضًا **Precision** و**F1-Score** لكل من ROUGE-1 وROUGE-2:
 
 
-> **$ROUGE-N_{F1} = (2 \times P \times R) / (P + R)$**
+> **$\mathrm{ROUGE}-N_{F1} = (2 \times P \times R) / (P + R)$**
 
 
 **ROUGE-L** (أطول تسلسل فرعي مشترك — Longest Common Subsequence):
 
 
-> **$ROUGE-L = ((1 + \beta^{2}) \cdot R_{lcs} \cdot P_{lcs}) / (R_{lcs} + \beta^{2} \cdot P_{lcs})$**
+> **$\mathrm{ROUGE}-L = ((1 + \beta^{2}) \cdot R_{lcs} \cdot P_{lcs}) / (R_{lcs} + \beta^{2} \cdot P_{lcs})$**
 
 
 حيث R₍lcs₎ = (LCS(X, Y)) / (|Ref|) و P₍lcs₎ = (LCS(X, Y)) / (|Generated|)، وLCS هو طول أطول تسلسل فرعي مشترك بين الملخصين (ليس بالضرورة متتاليًا، بل بنفس الترتيب).

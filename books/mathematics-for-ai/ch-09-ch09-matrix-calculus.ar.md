@@ -1488,7 +1488,7 @@ $$\nabla_{\!\mathbf z}L=\mathbf s-\mathbf y \tag{9.7}$$
 **الحل:**
 
 1. **تحديد:** الأوزان $\alpha_j=\frac{\exp(\mathbf q^\top\mathbf k_j/\sqrt d)}{\sum_l\exp(\mathbf q^\top\mathbf k_l/\sqrt d)}$؛ والخرج $\sum_j\alpha_j\mathbf v_j$.
-2. **حساب:** $\frac{\partial\alpha_j}{\partial\mathbf q}=\frac1{\sqrt d}\alpha_j\bigl(\mathbf k_j-\sum_l\alpha_l\mathbf k_l\bigr)$ ⟹ $\nabla_{\!\mathbf q}(\text{خرج})=\frac1{\sqrt d}\sum_j\alpha_j\bigl(\mathbf k_j-\bar{\mathbf k}\bigr)\mathbf v_j^\top$.
+2. **حساب:** $\frac{\partial\alpha_j}{\partial\mathbf q}=\frac1{\sqrt d}\alpha_j\bigl(\mathbf k_j-\sum_l\alpha_l\mathbf k_l\bigr)$ ⟹ \$\nabla_{\!\mathbf q}(\text{خرج})=\frac1{\sqrt d}\sum_j\alpha_j\bigl(\mathbf k_j-\bar{\mathbf k}\bigr)\mathbf v_j^\top\$.
 3. **تحقّق ✓:** عند $\alpha$ موحّدة (انتباه متساوٍ) نجد $\sum_j\alpha_j(\mathbf k_j-\bar{\mathbf k})=\mathbf 0$ ⟹ التدرّج يصفر كما يقتضي انعدام التمييز.
 4. **القاعدة:** «تراكب الانتباه تحسبها ⁦flash-attention⁩ ضمنيّاً» — بنية (9.6) نفسها بالحجم الذي يفرض تحسينات الذاكرة.
 
@@ -1583,7 +1583,7 @@ $$\nabla_{\!\mathbf z}L=\mathbf s-\mathbf y \tag{9.7}$$
 **الحل:**
 
 1. **تحديد:** يقسّم ⁦Adam⁩ التحديث على $\sqrt{\hat v_t}+\epsilon$ حيث $\hat v_t$ تقديرٌ متحرّك لمرّبع التدرّج $\mathbf g^2$.
-2. **حساب:** بما أنّ $\mathbb E[\mathbf g^2]$ يقارب تباين التدرّج، وهو يقيس تقوّس الحوض قطريّاً ⟹ $\frac{\mathbf g}{\sqrt{\mathbb E[\mathbf g^2]}}\approx H_{\text{قطري}}^{-1}\mathbf g$.
+2. **حساب:** بما أنّ $\mathbb E[\mathbf g^2]$ يقارب تباين التدرّج، وهو يقيس تقوّس الحوض قطريّاً ⟹ \$\frac{\mathbf g}{\sqrt{\mathbb E[\mathbf g^2]}}\approx H_{\text{قطري}}^{-1}\mathbf g\$.
 3. **تحقّق ✓:** في حوض قيمه الذاتيّة $(1,100)$ نجد الخطوة في الاتجاه الثاني تُقسّم على $\sim10$ ⟹ تقارب سرعة الاتجاهين كما يفعل ⁦Newton⁩ القطري.
 4. **القاعدة:** «⁦Adam⁩ ≈ ⁦Newton⁩ قطري مبسّط» — القرنة النظريّة لنجاحه على الأحواض سيّئة التكييف.
 

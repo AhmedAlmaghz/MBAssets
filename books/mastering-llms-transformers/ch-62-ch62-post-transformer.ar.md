@@ -244,7 +244,7 @@ class AdaptiveHybridBlock(nn.Module):
 |---|---|---|---|
 | Mixture-of-Depths | إهدار حسابي عبر الطبقات | حتى 50% من FLOPs للتمرير الأمامي | بحثي، تجريبي |
 | Byte-Level (BLT) | تحيّز Tokenizer اللغوي | يُلغي الحاجة لـ Tokenizer كليًا | بحثي مبكر جدًا |
-| Hybrid SSM-Attention (Jamba/Zamba) | O(n²) من Attention البحت | ذاكرة KV-Cache أصغر بكثير | **إنتاجي فعليًا** (Jamba متاح تجاريًا) |
+| Hybrid SSM-Attention (Jamba/Zamba) | $O(n^{2})$ من Attention البحت | ذاكرة KV-Cache أصغر بكثير | **إنتاجي فعليًا** (Jamba متاح تجاريًا) |
 | MoE (مُراجَعة) | حجم معاملات ثابت لكل الرموز | حوسبة أقل لكل رمز رغم حجم إجمالي أكبر | **إنتاجي راسخ** (Mixtral, DeepSeek-V3, GPT-4) |
 | نماذج الاستدلال (الفصل 60) | جودة الإجابة لمهام معقدة | — (يزيد الحوسبة عمدًا) | **إنتاجي فعليًا** (o1/o3/R1) |
 

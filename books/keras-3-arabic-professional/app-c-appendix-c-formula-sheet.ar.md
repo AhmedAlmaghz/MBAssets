@@ -115,10 +115,10 @@ $$\text{IoU} = \frac{|A \cap B|}{|A \cup B|}, \qquad \text{Dice} = \frac{2|A\cap
 ## 12. التوليد
 
 ### VAE — حدّ الـ KL
-$$D_{KL}(q \| p) = \sum_x q(x)\log\frac{q(x)}{p(x)}$$
+$$D_{\mathrm{KL}}(q \| p) = \sum_x q(x)\log\frac{q(x)}{p(x)}$$
 
 ### VAE — الخسارة
-$$\mathcal{L} = \mathbb{E}_{q(z|x)}\left[\log p(x|z)\right] - D_{KL}(q(z|x) \| p(z))$$
+$$\mathcal{L} = \mathbb{E}_{q(z|x)}\left[\log p(x|z)\right] - D_{\mathrm{KL}}(q(z|x) \| p(z))$$
 
 ### GAN
 $$\min_G \max_D \; \mathbb{E}_{x\sim data}\log D(x) + \mathbb{E}_{z\sim p(z)}\log(1-D(G(z)))$$

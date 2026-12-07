@@ -135,7 +135,7 @@ print(issubclass(Dog, Animal))  # True
 print(issubclass(Animal, Dog))  # False - العلاقة أحادية الاتجاه
 ```
 
-> 💡 **نصيحة الخبراء**: استخدم `isinstance()` دائماً بدلاً من `type(obj) == SomeClass` للتحقق من نوع كائن، لأن `isinstance()` تأخذ الوراثة بعين الاعتبار:
+> 💡 **نصيحة الخبراء**: استخدم `isinstance()` دائماً بدلاً من $type(obj) == SomeClass$ للتحقق من نوع كائن، لأن `isinstance()` تأخذ الوراثة بعين الاعتبار:
 ```python
 # ❌ لا يأخذ الوراثة في الحسبان
 if type(dog) == Animal:  # False حتى لو dog هو كلب (نوع فرعي من Animal)!
@@ -927,7 +927,7 @@ print(p1 == p2)     # True
 
 **تمرين 3**: أنشئ فئة مجردة `PaymentMethod` بـ abstractmethod باسم `process(amount)`. أنشئ فئتين فرعيتين: `CreditCard` و`PayPal`، كل منهما تطبع رسالة مختلفة عند `process()`.
 
-**تمرين 4**: أنشئ `@dataclass` باسم `Product` بحقول `name`, `price`, `quantity=1`. أضف method `total()` تحسب `price * quantity`. استخدم `frozen=True`.
+**تمرين 4**: أنشئ `@dataclass` باسم `Product` بحقول `name`, `price`, $quantity=1$. أضف method `total()` تحسب `price * quantity`. استخدم `frozen=True`.
 
 <details>
 <summary>✅ الحل</summary>
@@ -1050,7 +1050,7 @@ payroll.print_report()
 <details>
 <summary>❓ السؤال 2: ما الفرق بين isinstance() و type() == عند التحقق من نوع الكائن؟</summary>
 
-**الإجابة**: `isinstance(obj, Class)` تأخذ الوراثة بعين الاعتبار — تُرجع `True` إذا كان الكائن من تلك الفئة **أو من أي فئة فرعية منها**. بينما `type(obj) == Class` تتحقق من التطابق **الدقيق** فقط، وتُرجع `False` حتى لو كان الكائن من فئة فرعية. `isinstance()` هي الطريقة الموصى بها دائماً في Python.
+**الإجابة**: `isinstance(obj, Class)` تأخذ الوراثة بعين الاعتبار — تُرجع `True` إذا كان الكائن من تلك الفئة **أو من أي فئة فرعية منها**. بينما $type(obj) == Class$ تتحقق من التطابق **الدقيق** فقط، وتُرجع `False` حتى لو كان الكائن من فئة فرعية. `isinstance()` هي الطريقة الموصى بها دائماً في Python.
 </details>
 
 <details>

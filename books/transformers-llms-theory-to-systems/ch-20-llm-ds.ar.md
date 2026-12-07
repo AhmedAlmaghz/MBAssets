@@ -400,7 +400,7 @@ def safe_prompt(system_instructions: str, user_input: str) -> str:
 
 ### 9. الاعتماد على “حيل” قديمة
 
-**العرض**: “Take a deep breath” أو “I’ll tip you $200” قد لا تفعل شيئًا في 2026.
+**العرض**: “Take a deep breath” أو “I’ll tip you \$200” قد لا تفعل شيئًا في 2026.
 
 **الحل**: ركز على الوضوح والبنية، وليس الحيل.
 
@@ -408,7 +408,7 @@ def safe_prompt(system_instructions: str, user_input: str) -> str:
 
 **العرض**: النتائج تتغير بين تشغيل وآخر.
 
-**الحل**: استخدم `temperature=0` (أو منخفضة)، وثبّت إصدار النموذج.
+**الحل**: استخدم $temperature=0$ (أو منخفضة)، وثبّت إصدار النموذج.
 
 ## 20.8 أفضل الممارسات: قائمة المهندس المحترف
 

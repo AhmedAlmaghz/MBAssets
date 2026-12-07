@@ -27,11 +27,11 @@
 | العرض | السبب | الحل |
 |---|---|---|
 | الخسارة `nan` من أول حقبة | `log(0)` أو `softmax` بلا `from_logits` | `from_logits=True` |
-| الخسارة `nan` بعد حقبة | انفجار تدرّجات | `clipnorm=1.0` أو خفّض `lr` |
+| الخسارة `nan` بعد حقبة | انفجار تدرّجات | $clipnorm=1.0$ أو خفّض `lr` |
 | الخسارة لا تتحسّن | `lr` كبير/صغير، أو شبكة بلا تنشيط | جرّب `lr=1e-3` ثم `1e-4` |
 | الدقّة 50% بالضبط في تصنيف ثنائي | النموذج يتوقّع فئة واحدة | افحص توازن الأصناف |
 | `OverwriteError: Can't save the model` | الملف موجود | `overwrite=True` أو احذف الملف |
-| التدريب يتوقف مبكرًا بلا سبب | `EarlyStopping` بـ `patience=0` | اضبط `patience=3` أو أكثر |
+| التدريب يتوقف مبكرًا بلا سبب | `EarlyStopping` بـ $patience=0$ | اضبط $patience=3$ أو أكثر |
 | `AttributeError: 'NoneType' object has no attribute 'shape'` | طبقة لم تُبنَ بعد | مرّر `input_shape` أو `Input` |
 
 ## 4. أخطاء التقييم والتنبّؤ

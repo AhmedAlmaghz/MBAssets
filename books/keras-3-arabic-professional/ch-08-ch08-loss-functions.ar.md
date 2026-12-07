@@ -200,7 +200,7 @@ model.fit(x_train, y_train, sample_weight=weights, epochs=5, verbose=0)
 
 $$w_c = \frac{N}{K \cdot n_c}$$
 
-حيث $N$ إجمالي العيّنات، $K$ عدد الأصناف، $n_c$ عدد عيّنات الصنف $c$.
+حيث $N$ إجمالي العيّنات، \$K\$ عدد الأصناف، $n_c$ عدد عيّنات الصنف $c$.
 
 ```python
 class_weight = {0: 0.56, 1: 1.11, 2: 3.33}

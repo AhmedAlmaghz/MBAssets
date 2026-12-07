@@ -248,7 +248,7 @@ class OptimizablePromptModule:
 3. التكلفة بعد الخصم: $135 - 13.5 = 121.5$ ريالًا.
 4. الباقي: $150 - 121.5 = 28.5$ ريالًا.
 
-**Self-Consistency:** نولّد 5 مسارات بـ `temperature=0.7`:
+**Self-Consistency:** نولّد 5 مسارات بـ $temperature=0.7$:
 
 | المسار | الإجابة |
 |---|---:|

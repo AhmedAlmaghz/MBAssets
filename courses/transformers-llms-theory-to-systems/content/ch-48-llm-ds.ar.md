@@ -120,7 +120,7 @@ def compare_prompts(versions: list[str], test_cases: list[dict], llm):
 | النوع | ماذا يختبر؟ | مثال |
 | --- | --- | --- |
 | **Unit Tests** | دوال مساعدة (تطبيع، تقسيم) | `assert normalize("إ") == "ا"` |
-| **Integration Tests** | تدفق كامل $(RAG \to LLM) |$ `assert "باريس" in response` |
+| **Integration Tests** | تدفق كامل $(RAG \to LLM)$ | `assert "باريس" in response` |
 | **Regression Tests** | عدم تدهور | نفس الإدخال → نفس الإخراج (أو قريب) |
 | **Property Tests** | خصائص (طول، لغة، تنسيق) | `assert len(response) < 500` |
 | **Adversarial Tests** | هجمات | Prompt Injection، Jailbreak |
@@ -722,7 +722,7 @@ def log_experiment(name: str, config: dict, results: dict, notes: str):
 | --- | --- | --- | --- |
 | **PagedAttention** | انتباه مقسم | إدارة KV Cache بصفحات. | 11 |
 | **PEFT** | ضبط فعّال | LoRA، Adapters، Prefix. | 21 |
-| **Perplexity** | الحيرة | eˡᵒˢˢ. تقيس ارتياح النموذج. | 35 |
+| **Perplexity** | الحيرة | $e^{loss}$. تقيس ارتياح النموذج. | 35 |
 | **POPE** | — | معيار كشف الهلوسة البصرية. | 28 |
 | **PPO** | — | تحسين سياسة قريب. | 17 |
 | **Prefix Tuning** | ضبط بادئة | بادئة KV قابلة للتعلم. | 21 |
@@ -1045,7 +1045,7 @@ if torch.cuda.is_available():
 | trl | 0.11+ | SFT، DPO، ORPO، GRPO |
 | peft | 0.13+ | LoRA، IA3، Prefix |
 
-> **نصيحة**: **ثبّت الإصدارات** في `requirements.txt`. “أحدث إصدار” قد يكون غير متوافق. استخدم `pip freeze > requirements.txt` بعد التحقق.
+> **نصيحة**: **ثبّت الإصدارات** في `requirements.txt`. “أحدث إصدار” قد يكون غير متوافق. استخدم $pip freeze > requirements.txt$ بعد التحقق.
 
 ## ج.4 أدوات مساعدة
 
@@ -1123,7 +1123,7 @@ class ExperimentLogger:
 
 ## د.1 الفصل 1: الشبكات العصبية
 
-**التمرين 1 (3 فئات)**: استبدل Sigmoid + BCE بـ **Softmax + Cross-Entropy**. لاحظ أن التدرج يصبح `dz = a - y` (بنفس الصيغة). **تحقق**: مجموع الاحتمالات = 1.
+**التمرين 1 (3 فئات)**: استبدل Sigmoid + BCE بـ **Softmax + Cross-Entropy**. لاحظ أن التدرج يصبح $dz = a - y$ (بنفس الصيغة). **تحقق**: مجموع الاحتمالات = 1.
 
 **التمرين 2 (Iris)**: **StandardScaler** يتفوق عادة. **MinMax** قد يسبب مشاكل إذا كانت هناك قيم شاذة. **الدرس**: التطبيع ليس تفصيلًا.
 

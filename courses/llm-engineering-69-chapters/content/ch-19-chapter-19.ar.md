@@ -86,7 +86,7 @@
 |---|---|---|---|
 | البنية العامة | Dense Decoder-only | Dense / Sparse MoE (Mixtral) | Sparse MoE ضخمة |
 | آلية الانتباه | GQA قياسية | Sliding Window + GQA | **MLA** (ضغط كامن) |
-| تشفير الموضع | RoPE (θ=500000) | RoPE (θ=10000/1000000) | RoPE (مع MLA معدَّل) |
+| تشفير الموضع | $RoPE (\theta=500000)$ | $RoPE (\theta=10000/1000000)$ | RoPE (مع MLA معدَّل) |
 | التطبيع | RMSNorm (Pre-Norm) | RMSNorm (Pre-Norm) | RMSNorm (Pre-Norm) |
 | FFN | SwiGLU كثيفة | SwiGLU كثيفة / MoE (Mixtral) | SwiGLU + MoE (Fine-grained + Shared) |
 | توازن الأحمال (MoE) | — | Load Balancing Loss قياسي (Mixtral) | **Auxiliary-Loss-Free** |

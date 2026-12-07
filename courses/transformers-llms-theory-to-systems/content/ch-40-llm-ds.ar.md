@@ -147,9 +147,9 @@ def benchmark_vllm(url: str, prompt: str, num_requests: int = 100, concurrency: 
 | **TTFT** | Time to First Token | < 500ms |
 | **ITL** | Inter-Token Latency | < 50ms |
 | **Throughput** | طلبات في الثانية | حسب العتاد |
-| **Error Rate** | نسبة الأخطاء | < 1% |
+| **Error Rate** | نسبة الأخطاء | $< 1\%$ |
 | **GPU Utilization** | استخدام GPU | 70–90% |
-| **KV Cache Usage** | استخدام ذاكرة $KV | < 90\% |$
+| **KV Cache Usage** | استخدام ذاكرة KV | $< 90\%$ |
 | **Queue Length** | طول قائمة الانتظار | < 10 |
 
 ### 40.3.2 كود: مراقبة مع Prometheus

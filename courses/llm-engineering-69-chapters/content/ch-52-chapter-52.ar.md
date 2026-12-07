@@ -63,7 +63,7 @@
 BLEU يقيس **تطابق الـ n-grams** بين الترجمة المُولَّدة والمرجع البشري:
 
 
-> **$BLEU = BP \times \exp(\sum_{n=1}^{N}w_{n}logp_{n})$**
+> **$\mathrm{BLEU} = BP \times \exp(\sum_{n=1}^{N}w_{n}logp_{n})$**
 
 
 حيث:

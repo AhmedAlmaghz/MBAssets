@@ -72,7 +72,7 @@ loaded = keras.saving.load_model("model.keras")
 | `keras.layers.Rescaling(scale)` | تحجيم | `Rescaling(1/255)` |
 | `keras.layers.RandomFlip()` | قلب عشوائي | `RandomFlip("horizontal")` |
 | `keras.layers.RandomZoom()` | تكبير عشوائي | `RandomZoom(0.2)` |
-| `keras.layers.MixUp(...)` | تعزيز مركّب | `MixUp(alpha=0.2)` |
+| `keras.layers.MixUp(...)` | تعزيز مركّب | $MixUp(alpha=0.2)$ |
 | `keras.layers.RandAugment(...)` | تعزيز عشوائي | `RandAugment(num_layers=2, magnitude=10)` |
 | `keras.layers.Masking()` | قناع | `Masking()` |
 
@@ -83,7 +83,7 @@ loaded = keras.saving.load_model("model.keras")
 | `MeanSquaredError()` | انحدار | يعاقب الأخطاء الكبيرة بشدّة |
 | `MeanAbsoluteError()` | انحدار | أكثر متانة مع القيم الشاذّة |
 | `MeanAbsolutePercentageError()` | انحدار نسبي | نسبة مئوية |
-| `Huber(delta=1.0)` | انحدار | وسط MSE/MAE |
+| $Huber(delta=1.0)$ | انحدار | وسط MSE/MAE |
 | `LogCosh()` | انحدار | بديل Huber ناعم |
 | `BinaryCrossentropy(from_logits=...)` | ثنائي | `from_logits=True` مع مخرجات خام |
 | `CategoricalCrossentropy(from_logits=...)` | متعدّد (one-hot) | استخدم softmax |
@@ -103,7 +103,7 @@ loaded = keras.saving.load_model("model.keras")
 | `BinaryAccuracy()` | ثنائي |
 | `CategoricalAccuracy()` | متعدّد (one-hot) |
 | `SparseCategoricalAccuracy()` | متعدّد (أرقام) |
-| `TopKCategoricalAccuracy(k=5)` | متعدّد |
+| $TopKCategoricalAccuracy(k=5)$ | متعدّد |
 | `Precision()` | الدقّة |
 | `Recall()` | الاستدعاء |
 | `F1Score(average="macro")` | F1 |
@@ -145,7 +145,7 @@ model.compile(
 |---|---|
 | `EarlyStopping(monitor, patience, restore_best_weights=True)` | إيقاف مبكر |
 | `ModelCheckpoint(filepath, save_best_only=True)` | حفظ الأفضل |
-| `ReduceLROnPlateau(factor=0.5, patience=3)` | خفض LR عند الركود |
+| $ReduceLROnPlateau(factor=0.5, patience=3)$ | خفض LR عند الركود |
 | `TensorBoard(log_dir="logs")` | المراقبة (يتطلّب TensorFlow) |
 | `CSVLogger(filename)` | سجل CSV |
 | `LambdaCallback(on_epoch_end=...)` | إجراءات مخصّصة |
@@ -220,6 +220,6 @@ keras.saving.load_model("m.keras", compile=False)
 | ترميز موضعيّ | `keras.layers.Embedding(seq_len, d_model)` |
 | تضمين نصّ | `TextVectorization` + `Embedding` (راجع الفصل 27) |
 | نوافذ زمنيّة | `keras.utils.timeseries_dataset_from_array` |
-| معايرة خسارة متوازنة | `CategoricalFocalCrossentropy(gamma=2)` |
+| معايرة خسارة متوازنة | $CategoricalFocalCrossentropy(gamma=2)$ |
 | تدرّج يدويّ | `keras.GradientTape` (راجع الفصل 34) |
 | طبقة قابلة للقناع | `self.supports_masking = True` + `call(inputs, mask=None)` |

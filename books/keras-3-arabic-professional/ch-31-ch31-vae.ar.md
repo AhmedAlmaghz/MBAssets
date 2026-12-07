@@ -37,9 +37,7 @@ $$
 
 التدريب يُقلّل خسارة من جزأين:
 
-$$
-\mathcal{L} = \underbrace{\mathbb{E}_{q(z|x)}[\log p_\phi(x|z)]}_{\text{إعادة بناء}}\ -\ \underbrace{D_{KL}(q(z|x)\ \| p(z))}_{\text{قرب من الأسبق}}
-$$
+$$\mathcal{L} = \underbrace{\mathbb{E}_{q(z|x)}[\log p_\phi(x|z)]}_{\text{إعادة بناء}}\ -\ \underbrace{D_{\mathrm{KL}}(q(z|x)\ \| p(z))}_{\text{قرب من الأسبق}}$$
 
 حيث $p(z) = \mathcal{N}(0, I)$ هو التوزيع الأسبق. **إعادة البناء** تضمن أنّ الصورة تُعاد، و**تباعد KL** يضمن أنّ الفضاء كمّيّ ومتّصل.
 
@@ -47,9 +45,7 @@ $$
 
 حين يكون التوزيعان غاوسيّان، يُحسب تباعد KL تحليليًّا:
 
-$$
-D_{KL} = -\frac{1}{2}\sum_{j=1}^{J}\left(1 + \log \sigma_j^2 - \mu_j^2 - \sigma_j^2\right)
-$$
+$$D_{\mathrm{KL}} = -\frac{1}{2}\sum_{j=1}^{J}\left(1 + \log \sigma_j^2 - \mu_j^2 - \sigma_j^2\right)$$
 
 حيث $J$ بُعد الفضاء الكمّيّ.
 

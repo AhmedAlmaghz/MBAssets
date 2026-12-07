@@ -36,7 +36,7 @@
 الخطوة الحاسمة في أي نموذج Early Fusion هي الحصول على قاموس واحد $𝒱 = 𝒱_{text}\cup𝒱_{image}\cup𝒱_{audio}$، بحيث:
 
 
-> **$ID_{image}(i) = i + |𝒱_{text}|, ID_{audio}(j) = j + |𝒱_{text}| + |𝒱_{image}|$**
+> **ID₍image₎(i) = i + |𝒱₍text₎|, ID₍audio₎(j) = j + |𝒱₍text₎| + |𝒱₍image₎|**
 
 
 لتحويل صورة إلى رموز منفصلة، نستخدم **Vector Quantization (VQ)**. المشفّر $E_{\phi}$ يحوّل الصورة إلى خريطة ميزات مستمرة $z\in\mathbb{R}^{H^{′} \times W^{′} \times D}$، ثم لكل متجه في هذه الخريطة نجد أقرب "كلمة" في قاموس متعلَّم ${e_{1}, ..., e_{K}}\subset\mathbb{R}^{D}$:

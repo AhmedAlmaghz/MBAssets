@@ -81,7 +81,7 @@ Dice = 2|P∩Q| / (|P| + |Q|)
 
 ### التطبيع
 
-$\hat{x} = (x - \mu) / \sqrt{\sigma^{2} + \varepsilon},   y = \gamma\hat{x} + \beta$
+$\hat{x} = (x - \mu) / \sqrt{\sigma^{2} + \varepsilon}, y = \gamma\hat{x} + \beta$
 (ج.12) التطبيع القياسي.
 **لماذا تهمّ:**
 
@@ -107,7 +107,7 @@ $Attention(Q,K,V) = \mathrm{softmax}(QK^{\mathsf{T}} / \sqrt{d}_k)V$
 `√d_k`
 
 تمنع انفجار softmax.
-$MultiHead = Concat(head_{1}, \dots, head_h)W^{O},   head_{i} = Attention(QW_i^{Q}, KW_i^{K}, VW_i^{V})$
+$MultiHead = Concat(head_{1}, \dots, head_h)W^{O}, head_{i} = Attention(QW_i^{Q}, KW_i^{K}, VW_i^{V})$
 (ج.15) رؤوس متعددة.
 **لماذا تهمّ:**
 
@@ -128,7 +128,7 @@ L_NCE = −log [ exp(sim(z_i, z_i⁺)/τ) / Σ_j exp(sim(z_i, z_j)/τ) ]
 
 ترفع تشابه التمثيلات
 المتعاظرة (نفس الصورة بعد تعزيزتين) وتخفض المتباينة.
-$ELBO = E_q[\log p(x|z)] - KL(q(z|x) \parallel p(z))$
+ELBO = E_q[log p(x|z)] − KL(q(z|x) ‖ p(z))
 (ج.18) حدّ الأدل على التغيّر.
 **لماذا تهمّ:**
 
@@ -142,7 +142,7 @@ L_GAN = E_{x~data}[log D(x)] + E_{z}[log(1 − D(G(z)))]
 `max log D(G(z))`
 
 — أي خداع المميّز.
-$q(x_t | x_{t- 1}) = N(\sqrt{1-\beta_t} x_{t- 1}, \beta_tI)$
+q(x_t | $x_{t- 1}) = N(\sqrt{1-\beta_t} x_{t- 1}, \beta_tI$)
 (ج.20) خطوة الانتشار الأمامي.
 **لماذا تهمّ:**
 
@@ -157,13 +157,13 @@ Precision = TP/(TP+FP),   Recall = TP/(TP+FN),   F1 = 2·P·R/(P+R)
 
 الدقّة وحدها مخادعة
 في البيانات غير متوازنة.
-$IoU = |A \cap B| / |A \cup B|$
+IoU = |A ∩ B| / |A ∪ B|
 (ج.22) تقاطع فوق الاتحاد.
 **لماذا تهمّ:**
 
 مقياس الكشف والتجزئة؛
 القيم المعتادة: عتبة 0.5 لـ mAP@0.5.
-$mAP@0.5 = (1/C)\Sigma_c AP_c,   AP = \int P(R)dR$
+$mAP@0.5 = (1/C)\Sigma_c AP_c, AP = \int P(R)dR$
 (ج.23) متوسط الدقّة المتوسطة.
 **لماذا تهمّ:**
 
@@ -221,12 +221,12 @@ print(sp.solve(sp.Eq(df_dx, 0), w))   # [0]
 
 | المعادلة | ماذا تقول | أين تُستخدم |
 |---|---|---|
-| تحديث المتّجه | ‎w ← w − η ∇L | كلّ تدريب |
-| معدّل التعلّم الفعّال | ‎η~t = η₀ / √t | التخميد |
-| دقّة $\mathrm{softmax} | ‎p~i = e^{z}~i / \Sigma e^{z}~j |$ التصنيف |
-| خسارة الانتروبيا | ‎L = −Σ y~i log p~i | التصنيف |
-| التطبيع القياسي | ‎x̂ = (x − μ)/√(σ²+ε) | التهيئة |
-| انتباه مقيّس | ‎softmax(QKᵀ/√d~k)V | المحوّلات |
+| تحديث المتّجه | $‎w \leftarrow w - \eta \nabla L$ | كلّ تدريب |
+| معدّل التعلّم الفعّال | $‎\eta~t = \eta_{0} / \sqrt{t}$ | التخميد |
+| دقّة softmax | $‎p~i = e^{z}~i / \Sigma e^{z}~j$ | التصنيف |
+| خسارة الانتروبيا | $‎L = -\Sigma y~i \log p~i$ | التصنيف |
+| التطبيع القياسي | $‎\hat{x} = (x - \mu)/\sqrt{\sigma^{2}+\varepsilon}$ | التهيئة |
+| انتباه مقيّس | $‎\mathrm{softmax}(QK^{\mathsf{T}}/\sqrt{d}~k)V$ | المحوّلات |
 | خسارة التباين | ‎InfoNCE مع معامل حرارة | التعلّم الذاتي |
 
 
