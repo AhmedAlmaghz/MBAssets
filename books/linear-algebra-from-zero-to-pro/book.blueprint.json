@@ -1,0 +1,138 @@
+{
+  "maghzbook": {
+    "schema": "maghzbook.blueprint",
+    "version": 1,
+    "exportedAt": "2026-12-07T15:05:17.848Z",
+    "generator": "MaghzBook Admin"
+  },
+  "kind": "book",
+  "mode": "upsert",
+  "options": {
+    "replaceCurriculum": false,
+    "connectPlansBundles": true
+  },
+  "book": {
+    "slug": "linear-algebra-from-zero-to-pro",
+    "accent": "#2563eb",
+    "isPublished": true,
+    "isFeatured": false,
+    "order": 17,
+    "year": 2026,
+    "pages": 607,
+    "fileUrl": "books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf",
+    "sampleUrl": "books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf",
+    "priceCents": 14900,
+    "listPriceCents": 19900,
+    "fileAccess": "default",
+    "translations": [
+      {
+        "languageCode": "ar",
+        "title": "الجبر الخطي من الصفر إلى الاحتراف",
+        "subtitle": "من الحدس إلى البرهان... عبر أمثلة محلولة ورسوم توضيحية",
+        "description": "عشرون فصلاً في خمسة أجزاء: من المجموعات والدوال إلى المصفوفات والمتجهات، فالأنظمة والمحددات والتحويلات الخطية، ثم الفضاءات المتجهية والقيم الذاتية، وصولاً إلى التحليل بالقيم المفردة والطرق العددية وتطبيقات تعلّم الآلة.",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "التأسيس — الفصول 1–4\n  1. من الأعداد إلى الأبعاد — مجموعات، دوال، وفضاءات أولية\n  2. المصفوفات — اللغة الأساسية\n  3. المتجهات\n  4. العمليات على المصفوفات والقواعد الحاكمة\nالأنظمة والتحويلات — الفصول 5–8\n  5. أنظمة المعادلات الخطية وإزالة غاوس\n  6. المحددات — الهندسة والجبر\n  7. التحويلات الخطية — المصفوفة كحركة\n  8. تغيير الأساس والتمثيل المصفوفي\nالبنية العميقة — الفصول 9–12\n  9. الفضاءات المتجهية — الأساس، البعد، الرتبة\n  10. القيم والمتجهات الذاتية\n  11. التطابق، التماثل، والمتعددات الحدّية\n  12. الفضاءات الداخلية والمعايير والمسافات\nالتقنيات المتقدمة — الفصول 13–16\n  13. التعامد، غرام-شميدت، وتحليل QR\n  14. تحليل المصفوفات — LU / QR / الطيف\n  15. الأشكال التربيعية والتحليل بالقيم المفردة (SVD)\n  16. الشكل الكانوني لجوردان ونظريات متقدمة\nالتطبيقات والطرق العددية — الفصول 17–20\n  17. الطرق العددية في الجبر الخطي\n  18. الجبر الخطي في الإحصاء وتعلّم الآلة\n  19. تطبيقات في الهندسة والفيزياء والرسوم الحاسوبية\n  20. الخاتمة، المفردات، والمراجع",
+        "landingMd": "# الجبر الخطي من الصفر إلى الاحتراف\n\n**من الحدس إلى البرهان... عبر أمثلة محلولة ورسوم توضيحية**\n\nعشرون فصلاً في خمسة أجزاء: من المجموعات والدوال إلى المصفوفات والمتجهات، فالأنظمة والمحددات والتحويلات الخطية، ثم الفضاءات المتجهية والقيم الذاتية، وصولاً إلى التحليل بالقيم المفردة والطرق العددية وتطبيقات تعلّم الآلة.\n\n![الجبر الخطي من الصفر إلى الاحتراف](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## ماذا ستتعلّم\n\n- **التأسيس** — 4 فصول وملاحق\n- **الأنظمة والتحويلات** — 4 فصول وملاحق\n- **البنية العميقة** — 4 فصول وملاحق\n- **التقنيات المتقدمة** — 4 فصول وملاحق\n- **التطبيقات والطرق العددية** — 4 فصول وملاحق\n\n## الكتاب بالأرقام\n\n| الأجزاء | فصول وملاحق | صفحة | ساعة قراءة |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## فهرس المحتويات\n\n```text\nالتأسيس — الفصول 1–4\n  1. من الأعداد إلى الأبعاد — مجموعات، دوال، وفضاءات أولية\n  2. المصفوفات — اللغة الأساسية\n  3. المتجهات\n  4. العمليات على المصفوفات والقواعد الحاكمة\nالأنظمة والتحويلات — الفصول 5–8\n  5. أنظمة المعادلات الخطية وإزالة غاوس\n  6. المحددات — الهندسة والجبر\n  7. التحويلات الخطية — المصفوفة كحركة\n  8. تغيير الأساس والتمثيل المصفوفي\nالبنية العميقة — الفصول 9–12\n  9. الفضاءات المتجهية — الأساس، البعد، الرتبة\n  10. القيم والمتجهات الذاتية\n  11. التطابق، التماثل، والمتعددات الحدّية\n  12. الفضاءات الداخلية والمعايير والمسافات\nالتقنيات المتقدمة — الفصول 13–16\n  13. التعامد، غرام-شميدت، وتحليل QR\n  14. تحليل المصفوفات — LU / QR / الطيف\n  15. الأشكال التربيعية والتحليل بالقيم المفردة (SVD)\n  16. الشكل الكانوني لجوردان ونظريات متقدمة\nالتطبيقات والطرق العددية — الفصول 17–20\n  17. الطرق العددية في الجبر الخطي\n  18. الجبر الخطي في الإحصاء وتعلّم الآلة\n  19. تطبيقات في الهندسة والفيزياء والرسوم الحاسوبية\n  20. الخاتمة، المفردات، والمراجع\n```\n\n## النموذج المجاني (الجزءان الأول والثاني)\n\n[النموذج المجاني (الجزءان الأول والثاني) — 254 صفحة](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [الكتاب الكامل بصيغة PDF](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [حزمة التطبيق: الكتاب والأكواد والدفاتر (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [صفحة الكتاب التعريفية](landing/linear-algebra-from-zero-to-pro.html)\n\n> هذا كتاب عربي؛ النص الكامل لكل فصل متاح في النسخة العربية من الدورة.\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      },
+      {
+        "languageCode": "en",
+        "title": "Linear Algebra from Zero to Professional",
+        "subtitle": "From intuition to proof — through solved examples and illustrations",
+        "description": "Twenty chapters in five parts: from sets and functions to matrices and vectors, systems, determinants and linear transformations, vector spaces and eigenvalues, through SVD, numerical methods and machine-learning applications.",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "Foundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References",
+        "landingMd": "# Linear Algebra from Zero to Professional\n\n**From intuition to proof — through solved examples and illustrations**\n\nTwenty chapters in five parts: from sets and functions to matrices and vectors, systems, determinants and linear transformations, vector spaces and eigenvalues, through SVD, numerical methods and machine-learning applications.\n\n![Linear Algebra from Zero to Professional](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## What you will learn\n\n- **Foundation** — 4 chapters & appendices\n- **Systems & Transformations** — 4 chapters & appendices\n- **Structure** — 4 chapters & appendices\n- **Advanced Techniques** — 4 chapters & appendices\n- **Applications & Numerical** — 4 chapters & appendices\n\n## By the numbers\n\n| parts | chapters & appendices | pages | reading hours |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## Table of contents\n\n```text\nFoundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References\n```\n\n## Free sample (first two parts)\n\n[Free sample (first two parts) — 254 pages](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [Full book (PDF)](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [Download pack: book, scripts and notebooks (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [Book landing page](landing/linear-algebra-from-zero-to-pro.html)\n\n> This is an Arabic-language book; the complete text of every lesson is provided in the Arabic edition of this course.\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      },
+      {
+        "languageCode": "fr",
+        "title": "Algèbre linéaire, de zéro à l'expertise",
+        "subtitle": "De l'intuition à la démonstration — exemples résolus et illustrations",
+        "description": "Vingt chapitres en cinq parties : des ensembles et fonctions aux matrices et vecteurs, systèmes, déterminants et transformations linéaires, espaces vectoriels et valeurs propres, puis SVD, méthodes numériques et applications au machine learning.",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "Foundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References",
+        "landingMd": "# Algèbre linéaire, de zéro à l'expertise\n\n**De l'intuition à la démonstration — exemples résolus et illustrations**\n\nVingt chapitres en cinq parties : des ensembles et fonctions aux matrices et vecteurs, systèmes, déterminants et transformations linéaires, espaces vectoriels et valeurs propres, puis SVD, méthodes numériques et applications au machine learning.\n\n![Algèbre linéaire, de zéro à l'expertise](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## Ce que vous apprendrez\n\n- **Foundation** — 4 chapitres et annexes\n- **Systems & Transformations** — 4 chapitres et annexes\n- **Structure** — 4 chapitres et annexes\n- **Advanced Techniques** — 4 chapitres et annexes\n- **Applications & Numerical** — 4 chapitres et annexes\n\n## En chiffres\n\n| parties | chapitres et annexes | pages | heures de lecture |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## Table of contents\n\n```text\nFoundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References\n```\n\n## Extrait gratuit (deux premières parties)\n\n[Extrait gratuit (deux premières parties) — 254 pages](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [Livre complet (PDF)](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [Download pack: book, scripts and notebooks (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [Page du livre](landing/linear-algebra-from-zero-to-pro.html)\n\n> Ce livre est en arabe ; le texte intégral de chaque leçon est fourni dans l'édition arabe du cours.\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      },
+      {
+        "languageCode": "es",
+        "title": "Álgebra lineal, de cero a profesional",
+        "subtitle": "De la intuición a la demostración — ejemplos resueltos e ilustraciones",
+        "description": "Veinte capítulos en cinco partes: de conjuntos y funciones a matrices y vectores, sistemas, determinantes y transformaciones lineales, espacios vectoriales y valores propios, hasta SVD, métodos numéricos y aplicaciones de aprendizaje automático.",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "Foundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References",
+        "landingMd": "# Álgebra lineal, de cero a profesional\n\n**De la intuición a la demostración — ejemplos resueltos e ilustraciones**\n\nVeinte capítulos en cinco partes: de conjuntos y funciones a matrices y vectores, sistemas, determinantes y transformaciones lineales, espacios vectoriales y valores propios, hasta SVD, métodos numéricos y aplicaciones de aprendizaje automático.\n\n![Álgebra lineal, de cero a profesional](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## Qué aprenderás\n\n- **Foundation** — 4 capítulos y apéndices\n- **Systems & Transformations** — 4 capítulos y apéndices\n- **Structure** — 4 capítulos y apéndices\n- **Advanced Techniques** — 4 capítulos y apéndices\n- **Applications & Numerical** — 4 capítulos y apéndices\n\n## En cifras\n\n| partes | capítulos y apéndices | páginas | horas de lectura |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## Table of contents\n\n```text\nFoundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References\n```\n\n## Muestra gratuita (primeras dos partes)\n\n[Muestra gratuita (primeras dos partes) — 254 páginas](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [Libro completo (PDF)](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [Download pack: book, scripts and notebooks (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [Página del libro](landing/linear-algebra-from-zero-to-pro.html)\n\n> Este libro está en árabe; el texto completo de cada lección se ofrece en la edición árabe del curso.\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      },
+      {
+        "languageCode": "zh",
+        "title": "从零到精通的线性代数",
+        "subtitle": "从直觉到证明——通过例题与图解",
+        "description": "五大部分共20章：从集合与函数到矩阵与向量、方程组、行列式与线性变换，再到向量空间与特征值，直至奇异值分解、数值方法与机器学习应用。",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "Foundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References",
+        "landingMd": "# 从零到精通的线性代数\n\n**从直觉到证明——通过例题与图解**\n\n五大部分共20章：从集合与函数到矩阵与向量、方程组、行列式与线性变换，再到向量空间与特征值，直至奇异值分解、数值方法与机器学习应用。\n\n![从零到精通的线性代数](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## 你将学到什么\n\n- **Foundation** — 4 章与附录\n- **Systems & Transformations** — 4 章与附录\n- **Structure** — 4 章与附录\n- **Advanced Techniques** — 4 章与附录\n- **Applications & Numerical** — 4 章与附录\n\n## 数据概览\n\n| 大部分 | 章与附录 | 页 | 小时阅读 |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## Table of contents\n\n```text\nFoundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References\n```\n\n## 免费试读（前两大部分）\n\n[免费试读（前两大部分） — 254 页](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [完整电子书 PDF](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [Download pack: book, scripts and notebooks (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [图书介绍页](landing/linear-algebra-from-zero-to-pro.html)\n\n> 本书为阿拉伯语著作，每课全文见本课程的阿拉伯语版本。\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      },
+      {
+        "languageCode": "hi",
+        "title": "linear बीजगणित: शून्य से व्यावसायिक तक",
+        "subtitle": "अंतर्दृष्टि से प्रमाण तक — हल उदाहरण और चित्रों के साथ",
+        "description": "पाँच भागों में 20 अध्याय: समुच्चय और फलन से मैट्रिस व वेक्टर, निकाय, सारणिक और रैखिक रूपांतरण, वेक्टर स्थान व आइगेनवैल्यू, फिर SVD, संख्यात्मक विधियाँ और मशीन लर्निंग अनुप्रयोग।",
+        "coverUrl": "books/linear-algebra-from-zero-to-pro/cover.png",
+        "toc": "Foundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References",
+        "landingMd": "# linear बीजगणित: शून्य से व्यावसायिक तक\n\n**अंतर्दृष्टि से प्रमाण तक — हल उदाहरण और चित्रों के साथ**\n\nपाँच भागों में 20 अध्याय: समुच्चय और फलन से मैट्रिस व वेक्टर, निकाय, सारणिक और रैखिक रूपांतरण, वेक्टर स्थान व आइगेनवैल्यू, फिर SVD, संख्यात्मक विधियाँ और मशीन लर्निंग अनुप्रयोग।\n\n![linear बीजगणित: शून्य से व्यावसायिक तक](books/linear-algebra-from-zero-to-pro/cover.png)\n\n## आप क्या सीखेंगे\n\n- **Foundation** — 4 अध्याय और परिशिष्ट\n- **Systems & Transformations** — 4 अध्याय और परिशिष्ट\n- **Structure** — 4 अध्याय और परिशिष्ट\n- **Advanced Techniques** — 4 अध्याय और परिशिष्ट\n- **Applications & Numerical** — 4 अध्याय और परिशिष्ट\n\n## आँकड़ों में\n\n| भाग | अध्याय और परिशिष्ट | पृष्ठ | घंटे पठन |\n| ---: | ---: | ---: | ---: |\n| 5 | 20 | 607 | 4 |\n\n## Table of contents\n\n```text\nFoundation — Chapters 1–4\n  1. From Numbers to Dimensions — Sets, Functions and First Spaces\n  2. Matrices — The Fundamental Language\n  3. Vectors\n  4. Matrix Operations and the Rules That Govern Them\nSystems & Transformations — Chapters 5–8\n  5. Linear Systems and Gaussian Elimination\n  6. Determinants — Geometry and Algebra\n  7. Linear Transformations — Matrices as Motion\n  8. Change of Basis and Matrix Representation\nStructure — Chapters 9–12\n  9. Vector Spaces — Basis, Dimension and Rank\n  10. Eigenvalues and Eigenvectors\n  11. Isomorphism, Similarity and Polynomials\n  12. Inner Product Spaces, Norms and Distances\nAdvanced Techniques — Chapters 13–16\n  13. Orthogonality, Gram–Schmidt and QR Decomposition\n  14. Matrix Factorisations — LU, QR and the Spectral Theorem\n  15. Quadratic Forms and Singular Value Decomposition (SVD)\n  16. Jordan Canonical Form and Advanced Theorems\nApplications & Numerical — Chapters 17–20\n  17. Numerical Methods in Linear Algebra\n  18. Linear Algebra in Statistics and Machine Learning\n  19. Applications in Engineering, Physics and Computer Graphics\n  20. Conclusion, Glossary and References\n```\n\n## निःशुल्क नमूना (पहले दो भाग)\n\n[निःशुल्क नमूना (पहले दो भाग) — 254 पृष्ठ](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf)\n\n- [पूरी पुस्तक (PDF)](books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf)\n- [Download pack: book, scripts and notebooks (RAR)](downloads/linear-algebra-from-zero-to-pro.rar)\n- [पुस्तक परिचय पृष्ठ](landing/linear-algebra-from-zero-to-pro.html)\n\n> यह अरबी भाषा की पुस्तक है; प्रत्येक पाठ का पूरा text पाठ्यक्रम के अरबी संस्करण में उपलब्ध है।\n\n*م/ أحمد صالح المغز · Eng. Ahmed Saleh Al-Maghz · © 2026 MaghzBook*"
+      }
+    ],
+    "tags": [
+      "linear-algebra",
+      "mathematics",
+      "matrices",
+      "vectors",
+      "eigenvalues"
+    ],
+    "links": [
+      {
+        "type": "read",
+        "platform": "MaghzBook",
+        "label": "اقرأ النموذج المجاني — الجزءان الأول والثاني",
+        "url": "books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro-sample.pdf",
+        "languageCode": "ar",
+        "order": 0
+      },
+      {
+        "type": "download",
+        "platform": "PDF",
+        "label": "الكتاب الكامل PDF",
+        "url": "books/linear-algebra-from-zero-to-pro/linear-algebra-from-zero-to-pro.pdf",
+        "languageCode": "ar",
+        "order": 1
+      },
+      {
+        "type": "buy",
+        "platform": "MaghzBook",
+        "label": "صفحة الكتاب واقتناؤه",
+        "url": "landing/linear-algebra-from-zero-to-pro.html",
+        "order": 2
+      },
+      {
+        "type": "read",
+        "platform": "GitHub Pages",
+        "label": "صفحة الكتاب التعريفية",
+        "url": "landing/linear-algebra-from-zero-to-pro.html",
+        "order": 3
+      },
+      {
+        "type": "download",
+        "platform": "RAR",
+        "label": "حزمة المشتري: الكتاب الكامل + الأكواد + دفاتر Jupyter",
+        "url": "downloads/linear-algebra-from-zero-to-pro.rar",
+        "order": 4
+      },
+      {
+        "type": "download",
+        "platform": "GitHub",
+        "label": "مستودع المصدر والأكواد المرافقة",
+        "url": "https://github.com/AhmedAlmaghz/LinearAlgebra-Book",
+        "order": 5
+      }
+    ],
+    "bundleSlugs": []
+  }
+}

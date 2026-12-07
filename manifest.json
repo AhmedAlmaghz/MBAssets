@@ -1,7 +1,7 @@
 {
   "schema": "maghzbook.assets",
   "version": 1,
-  "generatedAt": "2026-11-26T19:09:33+00:00",
+  "generatedAt": "2026-12-07T15:41:20+00:00",
   "host": {
     "owner": "AhmedAlmaghz",
     "repo": "MBAssets",
@@ -61,13 +61,13 @@
         "book": 37011,
         "sample": 2044581,
         "archive": 3737651,
-        "course": 917561,
+        "course": 911984,
         "landing": 31615
       },
       "sha256": {
-        "book": "11252b0f47f9d4b0f0b8af664b4680ce21ad60a5de66f5165442a26227b6435e",
+        "book": "0be465bd19d55026d5b66ce760c02a4bfafe1eb88dc1156eef5d9f0cd902599a",
         "sample": "9ef1de3e94ffe168c53ad2c063475c99acc601d3bab23d42acd82bfd5a91e050",
-        "course": "2a074f1c1ef10fdfdeca385c84e31667bb0c1eb9d4c90696a51f4a4fcf28b008",
+        "course": "14d2cb6e7481fb4562628b878d21fe7d39db40dd9e678ce120e4bf8bc431541a",
         "landing": "cca269ffa1d5d84438b31b854b87aadb90455a80e7a693dd47301a6d721bb0b8"
       }
     },
@@ -109,13 +109,13 @@
         "book": 36809,
         "sample": 2356734,
         "archive": 7022025,
-        "course": 1194739,
+        "course": 1189671,
         "landing": 28690
       },
       "sha256": {
-        "book": "f1e062fbf4be924e1d79e2e57fc094fa5ae304510501280199b815a22bda2153",
+        "book": "624760ca97e0f403c3d795b48f374ee613488b9ac2a158b3c853f9105973f3b7",
         "sample": "d8fea8c60065dcce5cf704cfcb0faa38c8e046d8d6ee774b433b3ac109be8022",
-        "course": "03a984739f014922f9d52adf0d307854240ebeda01008fdebdc8f82dc6146250",
+        "course": "fe7d8bf9456519508b25982bddc93f4beeb8ae09041d58b25561a42d7184e9ba",
         "landing": "e78c4ef164774ea1e6c5b27355288513d917d8e702814e4bf3cd8d11aed43bab"
       }
     },
@@ -143,8 +143,7 @@
         "sample": "books/agent-harness-engineering/agent-harness-engineering-sample.pdf",
         "archive": "downloads/agent-harness-engineering.rar",
         "course": "courses/agent-harness-engineering/course.blueprint.json",
-        "landing": "landing/agent-harness-engineering.html",
-        "figures": "courses/agent-harness-engineering/media"
+        "landing": "landing/agent-harness-engineering.html"
       },
       "urls": {
         "cover": "books/agent-harness-engineering/cover.png",
@@ -152,21 +151,20 @@
         "sample": "books/agent-harness-engineering/agent-harness-engineering-sample.pdf",
         "archive": "downloads/agent-harness-engineering.rar",
         "course": "courses/agent-harness-engineering/course.blueprint.json",
-        "landing": "landing/agent-harness-engineering.html",
-        "figures": "courses/agent-harness-engineering/media"
+        "landing": "landing/agent-harness-engineering.html"
       },
       "sizes": {
         "cover": 961503,
         "book": 41271,
         "sample": 3814641,
         "archive": 7961173,
-        "course": 894852,
+        "course": 885932,
         "landing": 32452
       },
       "sha256": {
-        "book": "1494f5e5b18f339ffb1df12ae45376b3697ffa8a742b07fb81855f53090b0cb9",
+        "book": "1d5cad597fcd9a81b42f46552239670101015f0a82e524793fc3ca8534e762a5",
         "sample": "34b7ae25536e80faf2c3b2cf3002292ca8cbaf45fff88edd6fc1b640e060951c",
-        "course": "5b0f4b06af1372a2009a6a1129156ccd033113d174099bd8a4b594cf30ad36f9",
+        "course": "7a91e57efb199f9f2bd3d31591f047955dcc501d0baed646e64f9d8e11a065c4",
         "landing": "e8c95f7431d5339df7c5001436c3f9b3fd30f516a21eaba7b47e1d569dc3b128"
       }
     },
@@ -209,13 +207,13 @@
         "book": 36386,
         "sample": 7376306,
         "archive": 12920629,
-        "course": 525605,
+        "course": 517589,
         "landing": 32018
       },
       "sha256": {
-        "book": "0a2ac17a1960d37784665ed4d4d598d38270cf06f2fbee18c770d5ae02a9ba0c",
+        "book": "1adc08138c342c61f2cfd440aaad1911091b8c6689c03a158def29472ad3cd79",
         "sample": "30125f0800dc42a84e1ec7dcb32fdc9477d6b98d0e827dd103f70a257d8d2c6e",
-        "course": "346ebf36a09ce8c8d6251bfda560eb431e599216db89b713a1485940fd0654ee",
+        "course": "10f68d2f630751b9ac11207ad48f8a29c569a2ab91a23f39897dff2516819049",
         "landing": "67673bda67ca471a420e46e5a69eedd17f16dc11a7e63a8ed0db4ff0a5c552de"
       }
     },
@@ -258,13 +256,13 @@
         "book": 40460,
         "sample": 15071826,
         "archive": 14435399,
-        "course": 1053613,
+        "course": 1041046,
         "landing": 36188
       },
       "sha256": {
-        "book": "3dff67e3877be3fa80fc761cd8d841c0473824a23497a277e7333fb81b787aed",
+        "book": "cfe4a1e631f087dcac9dba158df193fbb32907a1aa845fde16e66692d07917a6",
         "sample": "907c871ee6ab39835a025381f48f8fee27440640902e9a683ae1bc343b8fb53b",
-        "course": "3d3ef194b9fcdec14ca86cd34f98e07034133b5102909ccec01255baeb7d628c",
+        "course": "e9438dfe41cdf10b46de6cafcbe78aac05b334408edece9bea0d5368cb6393df",
         "landing": "3df26f1478cfc06cf0ebca3fcc306097c959d6ef4cd2aa3c73277a642d0e5465"
       }
     },
@@ -292,8 +290,7 @@
         "sample": "books/mathematics-for-ai/mathematics-for-ai-sample.pdf",
         "archive": "downloads/mathematics-for-ai.rar",
         "course": "courses/mathematics-for-ai/course.blueprint.json",
-        "landing": "landing/mathematics-for-ai.html",
-        "figures": "courses/mathematics-for-ai/media"
+        "landing": "landing/mathematics-for-ai.html"
       },
       "urls": {
         "cover": "books/mathematics-for-ai/cover.png",
@@ -301,21 +298,20 @@
         "sample": "books/mathematics-for-ai/mathematics-for-ai-sample.pdf",
         "archive": "downloads/mathematics-for-ai.rar",
         "course": "courses/mathematics-for-ai/course.blueprint.json",
-        "landing": "landing/mathematics-for-ai.html",
-        "figures": "courses/mathematics-for-ai/media"
+        "landing": "landing/mathematics-for-ai.html"
       },
       "sizes": {
         "cover": 1841987,
         "book": 51884,
         "sample": 6790419,
         "archive": 16565674,
-        "course": 7395244,
+        "course": 7400651,
         "landing": 35600
       },
       "sha256": {
-        "book": "03f8fa407ab04307c3ee1b0bf53b6f4422349d14ac0dcba78e6004e18c02cef5",
+        "book": "dd15d5c7b13c0dd8033b51859291761febede3295d7d562322098c96c6506729",
         "sample": "6c4d965758c7f5038e509d8a4c56e89ab580f2979ba5250902bd77d373964208",
-        "course": "952b7e2477e996709ecea0312a924482283ee40ac36c1d8a640c2251b1404ac1",
+        "course": "2bdac57553939ebc75dbc89680fdea911ec29801ac19f369237d411755d37a47",
         "landing": "86af5662435f44fbf74d99faa8bd299b8ee36e721c5dd7a05a77df468e4042ea"
       }
     },
@@ -358,13 +354,13 @@
         "book": 53136,
         "sample": 4290001,
         "archive": 15484777,
-        "course": 1952822,
+        "course": 1933894,
         "landing": 41272
       },
       "sha256": {
-        "book": "3b87327930a276158abe509816198ab4cd8e6a65ca8ff962444492f31f34298e",
+        "book": "17433b8416225347cdc3a467cffa1ba63ea804b9ae83310cfa80c6344cb25270",
         "sample": "409e2d824efda3d21c3cb6c956df1233ffd0d5208a85224e6ac8f2722061b154",
-        "course": "2b36236f4472653daecae779287e3496efc4370eff8c66d46be714ce9afec05c",
+        "course": "28d82973fc020f590a24fcc3d8bc073efc6f10d83a2f66a397bdc4edf557f5e5",
         "landing": "bf469dd14f0dcd466ef4a2bd1be02e72f4a30cfc79e0cd50fb7dc971c15d08eb"
       }
     },
@@ -392,8 +388,7 @@
         "sample": "books/transformers-llms-theory-to-systems/transformers-llms-theory-to-systems-sample.pdf",
         "archive": "downloads/transformers-llms-theory-to-systems.rar",
         "course": "courses/transformers-llms-theory-to-systems/course.blueprint.json",
-        "landing": "landing/transformers-llms-theory-to-systems.html",
-        "figures": "courses/transformers-llms-theory-to-systems/media"
+        "landing": "landing/transformers-llms-theory-to-systems.html"
       },
       "urls": {
         "cover": "books/transformers-llms-theory-to-systems/cover.png",
@@ -401,21 +396,20 @@
         "sample": "books/transformers-llms-theory-to-systems/transformers-llms-theory-to-systems-sample.pdf",
         "archive": "downloads/transformers-llms-theory-to-systems.rar",
         "course": "courses/transformers-llms-theory-to-systems/course.blueprint.json",
-        "landing": "landing/transformers-llms-theory-to-systems.html",
-        "figures": "courses/transformers-llms-theory-to-systems/media"
+        "landing": "landing/transformers-llms-theory-to-systems.html"
       },
       "sizes": {
         "cover": 1782705,
         "book": 48563,
         "sample": 6879584,
         "archive": 21181378,
-        "course": 1568345,
+        "course": 1557426,
         "landing": 39278
       },
       "sha256": {
-        "book": "1427e1cdbabe097e63d6d284541a05d3aa22f4d0a0d47466a9c9b2f67653937d",
+        "book": "fdf6afeb2492e1f8ad41a6fda0cf20d9670e967f68ff93d9bb9a0d30d78b65d4",
         "sample": "1b748067c4bb585b8eca3910bc50165517ba6f4bbbee3b296bd4a0a49da1bb35",
-        "course": "5d3db6555e1ca521932ffb1ae0eb7763e8f015fa91b10486fd4d9ff6303c26a0",
+        "course": "2b045ad0c18453413dff727479b08cd928934b5bb68e7692de22e1594e50d5df",
         "landing": "e15ae4f1894e5293b1b936d62e443b972c2648af1690a3b5b74ede2abbfe355b"
       }
     },
@@ -443,8 +437,7 @@
         "sample": "books/llm-engineering-69-chapters/llm-engineering-69-chapters-sample.pdf",
         "archive": "downloads/llm-engineering-69-chapters.rar",
         "course": "courses/llm-engineering-69-chapters/course.blueprint.json",
-        "landing": "landing/llm-engineering-69-chapters.html",
-        "figures": "courses/llm-engineering-69-chapters/media"
+        "landing": "landing/llm-engineering-69-chapters.html"
       },
       "urls": {
         "cover": "books/llm-engineering-69-chapters/cover.png",
@@ -452,21 +445,20 @@
         "sample": "books/llm-engineering-69-chapters/llm-engineering-69-chapters-sample.pdf",
         "archive": "downloads/llm-engineering-69-chapters.rar",
         "course": "courses/llm-engineering-69-chapters/course.blueprint.json",
-        "landing": "landing/llm-engineering-69-chapters.html",
-        "figures": "courses/llm-engineering-69-chapters/media"
+        "landing": "landing/llm-engineering-69-chapters.html"
       },
       "sizes": {
         "cover": 1119506,
         "book": 52079,
         "sample": 9490370,
         "archive": 24179279,
-        "course": 3409283,
+        "course": 3398526,
         "landing": 42662
       },
       "sha256": {
-        "book": "423cd6fc69f17ed7bace351f32d15160523e0bc1e456fe0f44a154c44daca3ff",
+        "book": "c01270d59d1f0ae4113092faa2314b59fc470cc3962a149104c8f0ce711781b3",
         "sample": "93412ad2037424b7f01e98845984c06712fa74715ca4f197112bdb8f5fca7656",
-        "course": "3296f34983ab46f47ba8a1e69c6cc0bb7a6262423ec9e1d39da40039e9a91dda",
+        "course": "7982d8e687e1cf486e09eefca58d2ba547392c88a2ee61deeb6e8ea62bbda93c",
         "landing": "f844d98cde54830a234bff691341dfab75926fe8c80ab201c9e870c4ee68b9e8"
       }
     },
@@ -509,13 +501,13 @@
         "book": 25787,
         "sample": 7465711,
         "archive": 8350763,
-        "course": 360596,
+        "course": 355066,
         "landing": 29279
       },
       "sha256": {
-        "book": "86a6315f539238c2d0c09a481b851890ecc091b57e9a6b833a9d35d671106f96",
+        "book": "97ddc2362df6aa0346423bf2865d13946a36e0c0d8ccbffff876c66d68bca078",
         "sample": "70538e4e18aa60a48dab9b04dbe92bb05c2d629ca432a3ebe330e92d06b5ba82",
-        "course": "f39715ac9542e6c2e027e692894c3c2fabf2872642cd2116b5b5bfbb53e2050c",
+        "course": "4bc7236fe99474912391169a9eb4cf76c58a274d4661ef0b2d88daa08332f80f",
         "landing": "c96f1a81e544a39f96630e6460f1aa7b1adeb3b0f5063ced00f4d30180ced8f5"
       }
     },
@@ -557,13 +549,13 @@
         "book": 30766,
         "sample": 12656118,
         "archive": 16679569,
-        "course": 1255181,
+        "course": 1247258,
         "landing": 31645
       },
       "sha256": {
-        "book": "8068d3c5053892109223ad21732fc99e10151b6f75a7dd727c1c700bb665853e",
+        "book": "5926834763ff2a498b5d7926fd0b58fe6001357bc8dd029231ea3a7061acf489",
         "sample": "fdeea0a588dfd707908eb28282fc7f027cd9bc95f800d976f0867079c265a16f",
-        "course": "ed2712348195f592f3b7c838d8f031a63e7d12609fd8cc4a956ea0ea870da48b",
+        "course": "2e6d05d6c5994af674d1c27923113c9257e0ff677c682664610a9336cc1e60d8",
         "landing": "5a42e511b28591f19342636348d707d0237a7f5559c38d6385e7275812cbea3f"
       }
     },
@@ -606,13 +598,13 @@
         "book": 38077,
         "sample": 12430205,
         "archive": 15192474,
-        "course": 1033269,
+        "course": 1024946,
         "landing": 32005
       },
       "sha256": {
-        "book": "d60ea1cc5dbdf5078e858e915d56accfdc2f455cf2c709cce686067b13dd561d",
+        "book": "54a5b1c6c3a4a276f4244657893702c17ee4ea3e4bf1e1bdcbad065253b1cda6",
         "sample": "38cf97407a230f6c3f4a97f0f8f49040d2dc526fea445516754ececa40272d9e",
-        "course": "dc786d6663bab7ee9eb34d0a8dc167d186396b70743bbcca7759d40b5f8384ce",
+        "course": "b00c884d9190288402cc7b6656d59f543ef103c185d9aa000e85aedfbe758476",
         "landing": "031086ea05b4da1b196c73bbd7a5ee96a0c532666b7e425b9073309eff3c4be6"
       }
     },
@@ -655,13 +647,13 @@
         "book": 66051,
         "sample": 14055222,
         "archive": 43044657,
-        "course": 2534254,
+        "course": 2507570,
         "landing": 47448
       },
       "sha256": {
-        "book": "a50fbd574c57b5eb4f3a702ddc6a5e65a031251c00ae0b577cad848f8cd8fa3a",
+        "book": "fd8e4d7e07b4e291624c55878e91dbe711b1d91c0cfe8e123dc878635238d748",
         "sample": "506cbb0a1445102d9ebe48a029ed735c0755c59e6be531c81eb99027deb7fc6b",
-        "course": "b5535e18ee35e21d596a404ce853647013d590d34ba9b5a550c79a7a1cc23f11",
+        "course": "7a48d08c4cfd94e9a04a23f4be5d8c969eb814664cbd9803845b6dbd428e84e8",
         "landing": "7a34c2d7b84cd0e6597ddb21ed71f75144903db40d0495fcf1de6c513dd19ceb"
       }
     },
@@ -704,13 +696,13 @@
         "book": 28753,
         "sample": 5949048,
         "archive": 7802405,
-        "course": 627179,
+        "course": 618923,
         "landing": 31202
       },
       "sha256": {
-        "book": "22f289af466df7c6bcab282676dad318dfc1d199d41a60997223dfafe0b262bd",
+        "book": "33cc547f55ef89f4c4248310d49efeee6f70e6fac5ff0630252568e446d119e2",
         "sample": "120cda98907ce605b9a67d7af76ca9a27b857a1f99f3183a93b361caec5318ac",
-        "course": "749a5f7755116357216c1ef5ec95d46abacdad7264da4735676af8cb40ee95fa",
+        "course": "d35d605e6823f9c45c84d33de37bb300f1f1a2ec23fc3ddb25bc9a8374715d4f",
         "landing": "dce8398de064607d65f952d274ff11c6cbe3cc7c915e3080265b995979b36ac6"
       }
     },
@@ -739,8 +731,7 @@
         "sample": "books/calculus-simply/calculus-simply-sample.pdf",
         "archive": "downloads/calculus-simply.rar",
         "course": "courses/calculus-simply/course.blueprint.json",
-        "landing": "landing/calculus-simply.html",
-        "figures": "courses/calculus-simply/media"
+        "landing": "landing/calculus-simply.html"
       },
       "urls": {
         "cover": "books/calculus-simply/cover.png",
@@ -748,21 +739,20 @@
         "sample": "books/calculus-simply/calculus-simply-sample.pdf",
         "archive": "downloads/calculus-simply.rar",
         "course": "courses/calculus-simply/course.blueprint.json",
-        "landing": "landing/calculus-simply.html",
-        "figures": "courses/calculus-simply/media"
+        "landing": "landing/calculus-simply.html"
       },
       "sizes": {
         "cover": 1939283,
         "book": 49918,
         "sample": 11145486,
         "archive": 18944296,
-        "course": 1973552,
+        "course": 1975247,
         "landing": 31347
       },
       "sha256": {
-        "book": "9fcd830183acb09645207498d6d228de3542657661d03e24beb19b6f39619e72",
+        "book": "20dd54bc8a8ad15f3e2962b0156a3b44e2b03eea631d45f71c5d7e3aaf4b64d8",
         "sample": "163e075b68c10cafa7116fc0778d0337b5adc444a1f741dc288fdb951eb1a456",
-        "course": "9e6a2edc3102224bb4491ab7b3000481d718fb37f0d61ca660f224f768063377",
+        "course": "92f6234c2628ed6dd4f34b888a012b5e4fc28e8ff7a83a94ad2fba761013435e",
         "landing": "79566b80784dc1aeaa51f1aca1640f8896d36417b1cd65b1c9b8e1980579cc3c"
       }
     },
@@ -791,8 +781,7 @@
         "sample": "books/discrete-mathematics-for-computing/discrete-mathematics-for-computing-sample.pdf",
         "archive": "downloads/discrete-mathematics-for-computing.rar",
         "course": "courses/discrete-mathematics-for-computing/course.blueprint.json",
-        "landing": "landing/discrete-mathematics-for-computing.html",
-        "figures": "courses/discrete-mathematics-for-computing/media"
+        "landing": "landing/discrete-mathematics-for-computing.html"
       },
       "urls": {
         "cover": "books/discrete-mathematics-for-computing/cover.png",
@@ -800,21 +789,20 @@
         "sample": "books/discrete-mathematics-for-computing/discrete-mathematics-for-computing-sample.pdf",
         "archive": "downloads/discrete-mathematics-for-computing.rar",
         "course": "courses/discrete-mathematics-for-computing/course.blueprint.json",
-        "landing": "landing/discrete-mathematics-for-computing.html",
-        "figures": "courses/discrete-mathematics-for-computing/media"
+        "landing": "landing/discrete-mathematics-for-computing.html"
       },
       "sizes": {
         "cover": 1769939,
         "book": 30648,
         "sample": 2456444,
         "archive": 5191375,
-        "course": 741598,
+        "course": 713059,
         "landing": 28288
       },
       "sha256": {
-        "book": "bfc62fbc8eb145ca44998718175d1307ec3865e0876d6756a219d58796f66736",
+        "book": "73a0192b146b9876bc0092461f38955b2eba94102f1ec61cc48d3e57d333f8f3",
         "sample": "14324cb8fbcce6b05cf72e3ceee9cc8e8f087f3321aa6c82496f9e63295b629f",
-        "course": "fdb9a5ccb4aff232b57120d2b3d918b3c892c4af37277e6502b309d7190a3006",
+        "course": "4cf01bc4f3fbf7e26777ec789004551f3052ed3edf446f27d1c6dccf2b79bb0f",
         "landing": "7d68662a5b0180e743d52ec1014129c71f5a0d8150929f6f197cdfa9ba849221"
       }
     },
@@ -858,14 +846,14 @@
         "book": 32518,
         "sample": 3046303,
         "archive": 4226142,
-        "course": 867057,
-        "landing": 28186
+        "course": 863897,
+        "landing": 28408
       },
       "sha256": {
-        "book": "042907b62777255a9753f7c4ff847a65bc8970d5fdb8e1f031242be80267904b",
+        "book": "e65f59f39d970c045a54a1c3938f2876073d87c032dea71f74024cbd9b3e34a3",
         "sample": "a8a1596df5267ff1a3587c32d8cd4c450073bebe864ce0da33c19aa1682cbf6b",
-        "course": "efef9990914a33aec0ae7e71c6c59dd637d0b1fb4b0454909459b1b60696c3a1",
-        "landing": "605c2c788aa654dbc6b312665e0a98527a07bf6d331f4e2db5aa1cd2f7c98354"
+        "course": "569a2ea94663ee94baf623cc6cc0cb7654fac578cdbc7357f47b144cc7a7cab8",
+        "landing": "0b0a336fa7aaaec052c7a2bac9888f065a8ee6086bbb4e6f788b157976c97b36"
       }
     },
     {
@@ -908,17 +896,24 @@
         "book": 50143,
         "sample": 17354896,
         "archive": 44163791,
-        "course": 4077620,
+        "course": 4763271,
         "landing": 32083
       },
       "sha256": {
-        "book": "382d714def4d59387b10ea2e18e16a4414f696e73f5acbc9290b1c360a6ff7fa",
+        "book": "843b411367268ea12724021f2aa00014e6efceea44ea628ce03082ab1386cec9",
         "sample": "cbf472dc82734759957bc727e87a98687a6ea24580f127a33dc8d8c7fd7fbbc2",
-        "course": "267cbda89a143e24f510378ac645f7e5170b23862670ebbdc316b51464a4a52f",
+        "course": "41c2306211fe1c16f035b1f1f1e7332e87aa3c2b26b93fafc3a1a314f478b33c",
         "landing": "9308752155a95fb0249c754ba93d9f8de63f5645db7a81f82a4b432b06ab5d44"
       }
     }
   ],
+  "links": {
+    "mode": "internal",
+    "convention": "paths relative to the MaghzBook bundle root",
+    "base": "",
+    "baseEnvVar": "APP_URL",
+    "note": "resolve(path) = APP_URL ? APP_URL + '/' + path : path"
+  },
   "site": {
     "index": "index.html",
     "gallery": "landing/index.html",
@@ -933,12 +928,5 @@
       "brand/fonts/Cairo-Variable.ttf",
       "brand/fonts/IBMPlexSansArabic-Regular.ttf"
     ]
-  },
-  "links": {
-    "mode": "internal",
-    "convention": "paths relative to the MaghzBook bundle root",
-    "base": "",
-    "baseEnvVar": "APP_URL",
-    "note": "resolve(path) = APP_URL ? APP_URL + '/' + path : path"
   }
 }
