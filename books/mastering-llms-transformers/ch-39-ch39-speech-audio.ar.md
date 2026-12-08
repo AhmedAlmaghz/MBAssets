@@ -196,7 +196,7 @@ class ResidualVectorQuantizer(nn.Module):
 
 | الأسلوب | أمثلة | المبدأ | الميزة |
 |---|---|---|---|
-| **Cascade (تتابعي)** | $ASR\to LLM\to TTS$ منفصلة | ثلاث أنظمة مستقلة | بساطة، سهولة الصيانة |
+| **Cascade (تتابعي)** | ASR→LLM→TTS منفصلة | ثلاث أنظمة مستقلة | بساطة، سهولة الصيانة |
 | **Encoder-Decoder مباشر** | Whisper | صوت↔نص عبر Transformer عادي | دقة عالية للتفريغ |
 | **Discrete Tokens Unified** | AudioLM, Moshi, SpeechGPT | رموز صوتية داخل vocabulary LLM | زمن استجابة منخفض، تعبير صوتي (نبرة) محفوظ |
 | **Continuous Embedding Fusion** | Qwen-Audio | تضمينات مستمرة + Cross-Attention | يحافظ على تفاصيل دقيقة |

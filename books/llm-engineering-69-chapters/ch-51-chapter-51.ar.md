@@ -67,7 +67,7 @@
 ثم نمرره عبر طبقة خطية + Softmax:
 
 
-> **p(y|x) = softmax(W · h₍[CLS]₎ + b), W∈ℝ⁽C × d₍model₎⁾**
+> **$p(y|x) = \mathrm{softmax}(W \cdot h_{[CLS]} + b), W\in\mathbb{R}^{C \times d_{model}}$**
 
 
 حيث C عدد الفئات (مثلًا 3: سلبي/محايد/إيجابي). دالة الخسارة هي **Cross-Entropy** القياسية:
@@ -81,7 +81,7 @@
 هنا الاختلاف الجوهري: بدلًا من استخدام تمثيل واحد، نستخدم **كل** تمثيلات الـ Tokens:
 
 
-> **p(yᵢ|x) = softmax(W · hᵢ + b), ∀i∈{1, ..., n}**
+> **$p(y_{i}|x) = \mathrm{softmax}(W \cdot h_{i} + b), \forall i\in{1, ..., n}$**
 
 
 والخسارة الكلية هي **متوسط** خسارة Cross-Entropy عبر كل Token:

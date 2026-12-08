@@ -78,7 +78,7 @@
 بعد كل الاشتقاق الرياضي المعقد أعلاه (Variational Lower Bound على الاحتمالية اللوغاريتمية، بالضبط كما في VAE)، الورقة الأصلية لـ DDPM أظهرت أن التبسيط التالي **يعمل بشكل أفضل عمليًا** من الصيغة الكاملة النظرية:
 
 
-> **$\mathcal{L}_{simple}(\theta) = 𝔼_{t, 𝐱_{0}, \epsilon}[\parallel\epsilon - \epsilon_{\theta}(\sqrt{\alpha¯_{t}}𝐱_{0} + \sqrt{1 - \alpha¯_{t}}\epsilon, t)\parallel^{2}]$**
+> **$\mathcal{L}_{simple}(\theta) = \mathbb{E}_{t, 𝐱_{0}, \epsilon}[\parallel\epsilon - \epsilon_{\theta}(\sqrt{\alpha¯_{t}}𝐱_{0} + \sqrt{1 - \alpha¯_{t}}\epsilon, t)\parallel^{2}]$**
 
 
 بعبارة أخرى، وهذا جوهر الفكرة كلها: **خذ صورة حقيقية، اختر خطوة زمنية عشوائية t، أضف ضوضاء عشوائية بمقدار يحدده t، ثم دُرِّب الشبكة لتخمين تلك الضوضاء بالضبط عبر خسارة MSE بسيطة جدًا**. هذا تدريب **خاضع للإشراف ضمنيًا (Self-Supervised)** بامتياز: لا نحتاج تسميات، فقط صور وصيغة رياضية بسيطة.

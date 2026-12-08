@@ -33,10 +33,10 @@
 
 #### أ. الترميز المنفصل الموحّد (Unified Discrete Tokenization)
 
-الخطوة الحاسمة في أي نموذج Early Fusion هي الحصول على قاموس واحد $𝒱 = 𝒱_{text}\cup𝒱_{image}\cup𝒱_{audio}$، بحيث:
+الخطوة الحاسمة في أي نموذج Early Fusion هي الحصول على قاموس واحد $\mathcal{V} = \mathcal{V}_{text}\cup\mathcal{V}_{image}\cup\mathcal{V}_{audio}$، بحيث:
 
 
-> **ID₍image₎(i) = i + |𝒱₍text₎|, ID₍audio₎(j) = j + |𝒱₍text₎| + |𝒱₍image₎|**
+> **$ID_{image}(i) = i + |\mathcal{V}_{text}|, ID_{audio}(j) = j + |\mathcal{V}_{text}| + |\mathcal{V}_{image}|$**
 
 
 لتحويل صورة إلى رموز منفصلة، نستخدم **Vector Quantization (VQ)**. المشفّر $E_{\phi}$ يحوّل الصورة إلى خريطة ميزات مستمرة $z\in\mathbb{R}^{H^{′} \times W^{′} \times D}$، ثم لكل متجه في هذه الخريطة نجد أقرب "كلمة" في قاموس متعلَّم ${e_{1}, ..., e_{K}}\subset\mathbb{R}^{D}$:

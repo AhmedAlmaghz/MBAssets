@@ -2320,7 +2320,7 @@ $$ \alpha_{ij}=\frac{\exp\!\big(\mathrm{LeakyReLU}(a^{\!\top}[Wh_i\|Wh_j])\big)}
 | 43.4 | التجميع الطيفي | $\min\mathrm{Ncut}$⇒متّجهات $\mathcal L$ | fig-4303 |
 | 43.5 | الالتفاف البيانيّ | $H^{(l+1)}=\sigma(\hat A_{\mathrm{sym}}H^{(l)}W^{(l)})$ | fig-4304 |
 | 43.6 | ثبات التبديل | $F(\pi G,\pi X)=\pi F(G,X)$ | fig-4305 |
-| 43.7 | تمرير الرسائل وWL | رسائل متكرّرة $\le WL$ | fig-4306 |
+| 43.7 | تمرير الرسائل وWL | رسائل متكرّرة ≤ WL | fig-4306 |
 | 43.8 | الانتباه البيانيّ | $\alpha_{ij}=\mathrm{softmax}(a^\top[Wh_i\|Wh_j])$ | fig-4307 |
 
 ### عشرون تمريناً محلولاً (إجابات موجزة)
