@@ -1,7 +1,7 @@
 {
   "schema": "maghzbook.assets",
   "version": 1,
-  "generatedAt": "2026-12-08T14:33:44+00:00",
+  "generatedAt": "2026-12-09T03:56:51+00:00",
   "host": {
     "owner": "AhmedAlmaghz",
     "repo": "MBAssets",
@@ -29,7 +29,7 @@
       "dir": "GameTheory",
       "accent": "#b45309",
       "order": 1,
-      "pages": 248,
+      "pages": 447,
       "priceCents": 7900,
       "listPriceCents": 9900,
       "tags": [
@@ -58,17 +58,17 @@
       },
       "sizes": {
         "cover": 1638224,
-        "book": 37011,
-        "sample": 2044581,
+        "book": 37017,
+        "sample": 4669696,
         "archive": 3737651,
-        "course": 912345,
-        "landing": 31615
+        "course": 912351,
+        "landing": 31620
       },
       "sha256": {
-        "book": "9f7ffcc971ea0a6c3a2ef7ae047e6ced4a45ef8af4e49e60c79de5f07d2b9647",
-        "sample": "9ef1de3e94ffe168c53ad2c063475c99acc601d3bab23d42acd82bfd5a91e050",
-        "course": "d900c2bb6a99bdba1b1db6e600e4f78210d9674c93e0c58379314329f00231c8",
-        "landing": "cca269ffa1d5d84438b31b854b87aadb90455a80e7a693dd47301a6d721bb0b8"
+        "book": "7fdb602b480cf2c439ab82b5c3d7d3b11fb83304c557d1d93f86a0975e053081",
+        "sample": "453ce1a1f1f46697426ec1e802c168bdfe291d8ca8980d300c6ab6ca5effd9b3",
+        "course": "07304998809b70a9338ab2c773fc99e2b0463ee0ce37782c299771a8b12a309d",
+        "landing": "f7d5bc6ac6a61ad8a6e434ab76e6ffb379bd1c843b3ddb544ae2b087836e9e4b"
       }
     },
     {
@@ -107,16 +107,16 @@
       "sizes": {
         "cover": 1328728,
         "book": 36809,
-        "sample": 2356734,
+        "sample": 2427983,
         "archive": 7022025,
         "course": 1189661,
         "landing": 28690
       },
       "sha256": {
-        "book": "237c35f88ab5681c149d3e38259c817670b709f96adca534912e953f796d0780",
-        "sample": "d8fea8c60065dcce5cf704cfcb0faa38c8e046d8d6ee774b433b3ac109be8022",
-        "course": "1bf1d4a6b0b00f61dccb610713165af0c4bdc4479a528bc04b50e74082830b44",
-        "landing": "e78c4ef164774ea1e6c5b27355288513d917d8e702814e4bf3cd8d11aed43bab"
+        "book": "2c4ea979b6979d2ee40a182401acd25e544978fe6d05b709665d4b28f73475da",
+        "sample": "3f12274faaaf25f85ed5731755cf941131bd7b7fa49653cae619b76c463daf30",
+        "course": "60c71fdc24ecf1cfd1b3ada34ada6cbff9db95c514662b171a93bdf5b698893c",
+        "landing": "fb12b2c81c32c7dc5b704003bc8173323a265e210b01fa3b1ade9f7365c3608a"
       }
     },
     {
@@ -156,15 +156,15 @@
       "sizes": {
         "cover": 961503,
         "book": 41271,
-        "sample": 3814641,
+        "sample": 3815074,
         "archive": 7961173,
         "course": 885951,
         "landing": 32452
       },
       "sha256": {
-        "book": "3fc90deb4e6ec086fb93cdc9cefb4858d82a70e1d9e742f40b5dc6a1c79682d2",
-        "sample": "34b7ae25536e80faf2c3b2cf3002292ca8cbaf45fff88edd6fc1b640e060951c",
-        "course": "4b1d09f7201c4f5f7d5dd9cc63a83ffa2bb3beca198c16f32a85650a55b59d57",
+        "book": "9215ac9ce3ffcfae12cb2b65fb4019df184964f0b9d0dd7a922ce1f3b477e70a",
+        "sample": "730d3027e8536e41c038b9eddc7aa2220b7bed49671e991e0a7799c6655044b0",
+        "course": "16ae73eb4f7839e56aa1539fb477b24487d0ad244e95d81276b777f70cfcd52c",
         "landing": "e8c95f7431d5339df7c5001436c3f9b3fd30f516a21eaba7b47e1d569dc3b128"
       }
     },
@@ -205,16 +205,16 @@
       "sizes": {
         "cover": 1763766,
         "book": 36386,
-        "sample": 7376306,
+        "sample": 7470708,
         "archive": 12920629,
         "course": 517606,
         "landing": 32018
       },
       "sha256": {
-        "book": "74db903d0e22e05b0a7abf611cd06323f6bdc9f6cbfe203e866d5e844f006d79",
-        "sample": "30125f0800dc42a84e1ec7dcb32fdc9477d6b98d0e827dd103f70a257d8d2c6e",
-        "course": "c62c8526313a8b544f3d6965639754fe878568f7307866556d2838d6866570d4",
-        "landing": "67673bda67ca471a420e46e5a69eedd17f16dc11a7e63a8ed0db4ff0a5c552de"
+        "book": "3339186d44b40889c1e2df6f2aacd79bb8b2b37f405d21fb09e32a052c06f68b",
+        "sample": "027c84fdb9f2572c8f715d923068a03e13fa006252c7ba31056a3407d413c351",
+        "course": "ea3484526941fd6ffa2d31896f4d847b2692e8082bc6a9e51fd441475f795822",
+        "landing": "8e87f562092d178de450345b1cb0909ea47fb93c66c4f8ef36a875eec7df46b2"
       }
     },
     {
@@ -254,16 +254,16 @@
       "sizes": {
         "cover": 1550502,
         "book": 40460,
-        "sample": 15071826,
+        "sample": 15265948,
         "archive": 14435399,
         "course": 1041251,
         "landing": 36188
       },
       "sha256": {
-        "book": "58c1eb840388d51efbcc05b725189521132afccf0c98793d02aa11ee087cbe04",
-        "sample": "907c871ee6ab39835a025381f48f8fee27440640902e9a683ae1bc343b8fb53b",
-        "course": "fcba34fc02449a0f04944d35f2b0adf4e0d91113489c7d81026617fd6489bbb5",
-        "landing": "3df26f1478cfc06cf0ebca3fcc306097c959d6ef4cd2aa3c73277a642d0e5465"
+        "book": "f56c8099dca50606cf953c7fcd493aefbb497deb7423725b38f89ae222fa7f8d",
+        "sample": "905753f925fcaf61ebca09768beb1e012097e851bb854ae6afbdbd6a60945772",
+        "course": "14f2e4cc7231669e939a1ccf51e3dc991cc5e1f7ee9e4fc251e25910b858ae39",
+        "landing": "0ea1a220ef3278772b14aba0a3d78754edb1aff2da2c788d18c0bf08e8984ed3"
       }
     },
     {
@@ -273,7 +273,7 @@
       "dir": "MathAI book",
       "accent": "#0f766e",
       "order": 6,
-      "pages": 1676,
+      "pages": 2827,
       "priceCents": 14900,
       "listPriceCents": 19900,
       "tags": [
@@ -303,16 +303,16 @@
       "sizes": {
         "cover": 1841987,
         "book": 51884,
-        "sample": 6790419,
+        "sample": 6598376,
         "archive": 16565674,
         "course": 7404596,
         "landing": 35600
       },
       "sha256": {
-        "book": "9a8d244a36438ebed9eb9abf094829ec8caec1163a77e948a1be4466db15b421",
-        "sample": "6c4d965758c7f5038e509d8a4c56e89ab580f2979ba5250902bd77d373964208",
-        "course": "6a86bb522998a30269214a9dea1a28e4c0bd312ba5f5d4d94e79aa6c100fa8c9",
-        "landing": "86af5662435f44fbf74d99faa8bd299b8ee36e721c5dd7a05a77df468e4042ea"
+        "book": "0f0995768e315f56b32341c3ca517af4ee7813a771d163d608d1f9866a91764a",
+        "sample": "77df2494ec47f2b3ffac48842f07e9f23e5b2d238fe6451661d4a96f84e84a8f",
+        "course": "7314be8fd3828d6c4694e679005e632676338d29e4b6530894bf203825380e18",
+        "landing": "050e27c78a6ebaa32e1be7fac3d4eb3be9645d18ae25eadefdaefd58b7f09e35"
       }
     },
     {
@@ -358,9 +358,9 @@
         "landing": 41272
       },
       "sha256": {
-        "book": "0bc6852414c64fbf4a84a891f492d7119901c803eff440779b321c8b7939e7f7",
-        "sample": "409e2d824efda3d21c3cb6c956df1233ffd0d5208a85224e6ac8f2722061b154",
-        "course": "facf88df96e25729f64c01de3e4a09450771a83a9597e8fb4b24250f693b9c35",
+        "book": "bf9aed60596565a551aaebe2f4717c31f92bda9a0d060eb6e6fc67807ce7af9f",
+        "sample": "2125e713e46e4b7826201889997c5836e25b41924d1e0784a5e722b71095340d",
+        "course": "5a2a62ce04285591432f0bd177b73d4864a485ecb75a90a633e03c6ce7da2cdd",
         "landing": "bf469dd14f0dcd466ef4a2bd1be02e72f4a30cfc79e0cd50fb7dc971c15d08eb"
       }
     },
@@ -401,15 +401,15 @@
       "sizes": {
         "cover": 1782705,
         "book": 48563,
-        "sample": 6879584,
+        "sample": 6879856,
         "archive": 21181378,
         "course": 1557532,
         "landing": 39278
       },
       "sha256": {
-        "book": "2507b87b51859dcd7eebdb1bc1db34340ae2da47989b7a464da184fd7d9233e5",
-        "sample": "1b748067c4bb585b8eca3910bc50165517ba6f4bbbee3b296bd4a0a49da1bb35",
-        "course": "a72dce671e33a6140f0a2ac406920223912754aec38d8c51dae59d0326a3766b",
+        "book": "ca857c33e6e4288f47657ef904d747931fad4345a2c05646d9dd093ff4d70a62",
+        "sample": "ea6e83dda6777b2aee2fea4e3001ec4bb7a4ded48ef9aaaddfdafda7789502c8",
+        "course": "22e2606c4ff8c5bec5e48f2b82c7729d28d83b2fe3fedf94677dcd51cf0bb8bf",
         "landing": "e15ae4f1894e5293b1b936d62e443b972c2648af1690a3b5b74ede2abbfe355b"
       }
     },
@@ -450,16 +450,16 @@
       "sizes": {
         "cover": 1119506,
         "book": 52079,
-        "sample": 9490370,
+        "sample": 9476804,
         "archive": 24179279,
         "course": 3398943,
         "landing": 42662
       },
       "sha256": {
-        "book": "a9d96818972b20c3f47066579a75644502574c52f0c863e557874836b8fcfa32",
-        "sample": "93412ad2037424b7f01e98845984c06712fa74715ca4f197112bdb8f5fca7656",
-        "course": "2cb3d13845839b63c7404fbfaf233c62df31b1ad21f2012b97b878592f3b5ac3",
-        "landing": "f844d98cde54830a234bff691341dfab75926fe8c80ab201c9e870c4ee68b9e8"
+        "book": "4646d42c016fa601a0294045a92a4e3064a11d80b4931930493330c236ab566b",
+        "sample": "638b696955888b0298d609dbb441bed43fac936b6d3e8efaace2ab9bf05840b4",
+        "course": "daf36f2391b8ddbac51c39543e8aaaf7dd2e65abc3ac12eb1520bd26e1dbc849",
+        "landing": "f7db3b1414cd6b19bdd3ed1ccd745662fa209b6b34a33c179cf4da5681caa2a9"
       }
     },
     {
@@ -479,7 +479,7 @@
         "python"
       ],
       "chapters": 20,
-      "attachments": 40,
+      "attachments": 38,
       "files": {
         "cover": "books/opencv-5-ai-vision/cover.png",
         "book": "books/opencv-5-ai-vision/book.blueprint.json",
@@ -498,17 +498,17 @@
       },
       "sizes": {
         "cover": 1717311,
-        "book": 25787,
+        "book": 25547,
         "sample": 7465711,
         "archive": 8350763,
-        "course": 355085,
-        "landing": 29279
+        "course": 354306,
+        "landing": 29211
       },
       "sha256": {
-        "book": "3a5ee5d38684b8153314c138829d1ee458f336a0ca3d4194c22217a0dee95648",
-        "sample": "70538e4e18aa60a48dab9b04dbe92bb05c2d629ca432a3ebe330e92d06b5ba82",
-        "course": "f3eb017c2ad72910d23954604de3b35238b8e6d7a059704dd16f0d7f4acd03b1",
-        "landing": "c96f1a81e544a39f96630e6460f1aa7b1adeb3b0f5063ced00f4d30180ced8f5"
+        "book": "50bb18605eb9631e62e5bf2af2a145bca5e87c4c9b7c2022f4c05c50c045dce9",
+        "sample": "6db6e67ba29374436d6447311743002118d6d1f3cde91db42fca4d4792aee8e7",
+        "course": "9adc5992b5188d812068912bf91a0c1e5df0412d038d0efd0ee576364a5b044a",
+        "landing": "99fd6c21a6ce1ed8226fc4665bfecd1387434523f6593301762ac71d229798dd"
       }
     },
     {
@@ -547,16 +547,16 @@
       "sizes": {
         "cover": 1529034,
         "book": 30766,
-        "sample": 12656118,
+        "sample": 12870427,
         "archive": 16679569,
         "course": 1247281,
         "landing": 31645
       },
       "sha256": {
-        "book": "b60429f14b67b344a970f78a59797ef16c866d18da608d6e8c5975c488ace1a4",
-        "sample": "fdeea0a588dfd707908eb28282fc7f027cd9bc95f800d976f0867079c265a16f",
-        "course": "486af87d2f71f467f570fdc8809025ae388963243dccbc717863f4f9d9b0ca51",
-        "landing": "5a42e511b28591f19342636348d707d0237a7f5559c38d6385e7275812cbea3f"
+        "book": "aa125cbea2526a981c0b1565b83e30bde926fcc83d325d6a56c6b14852b49297",
+        "sample": "43e43caa510355556685e7123194b8f857ef99b2ef7f26e9f3990071a5aaf1a7",
+        "course": "606d8aeb0d9678cc2f38b3159810cce49d8b1598e9b5a2f814461cf0b6083167",
+        "landing": "41bb3c97764923713902a64410fd2ffcc548adee06e2325a65b4bd04244615d7"
       }
     },
     {
@@ -602,10 +602,10 @@
         "landing": 32005
       },
       "sha256": {
-        "book": "67f794f5b29cfd83acddfc8d3abbe38c08828618e2e9c0704d18b6ea66b053f5",
-        "sample": "38cf97407a230f6c3f4a97f0f8f49040d2dc526fea445516754ececa40272d9e",
-        "course": "f756a4d9f616188057ae7fa108483af9b93f2d49754f86fd8d656db474a7f018",
-        "landing": "031086ea05b4da1b196c73bbd7a5ee96a0c532666b7e425b9073309eff3c4be6"
+        "book": "a9fa9db813c1e8c646351ab2a28ea7d760c10594b0b6290f6fefc81453e27146",
+        "sample": "fc91a008d018219d8d351553d61b69c157df0cfe1cfb09e22300ad6398fa78d1",
+        "course": "e87c62b370f28f97adde7b08dfdb018b249370a02f662d1c0ab8bd910f4c2893",
+        "landing": "94afc7ff46970afb894cb597d0f3125d00f7bef0710ad6d3464edd5eed334b8b"
       }
     },
     {
@@ -615,7 +615,7 @@
       "dir": "Sci-kit-Learn",
       "accent": "#0d9488",
       "order": 13,
-      "pages": 1308,
+      "pages": 1446,
       "priceCents": 14900,
       "listPriceCents": 19900,
       "tags": [
@@ -645,16 +645,16 @@
       "sizes": {
         "cover": 1595001,
         "book": 66051,
-        "sample": 14055222,
+        "sample": 14371092,
         "archive": 43044657,
         "course": 2508040,
         "landing": 47448
       },
       "sha256": {
-        "book": "9893224828e14a5b54eb649ff159f149f81f17e892de4d0c15571504e1d62889",
-        "sample": "506cbb0a1445102d9ebe48a029ed735c0755c59e6be531c81eb99027deb7fc6b",
-        "course": "5fe0cc7f58c59ff50c002980bd5be0bba301af11ad953fd111e6585353ef9e92",
-        "landing": "7a34c2d7b84cd0e6597ddb21ed71f75144903db40d0495fcf1de6c513dd19ceb"
+        "book": "8243d28b44bce4d7763d7b51b0a96e1794df9c7d15fda7a9e7e3a3c584aa6d78",
+        "sample": "58d98af448f130ac500a340261f57c157e7de1558046afc418580ef805853837",
+        "course": "7e8c8e598f9a0fa22a66dbfc5498c79585cf84ff1ca4026ce0719bdeb3db5d18",
+        "landing": "786aaf2dd191e48cde69386dd810dfe22f0f6dd4f9e86254de2edf0ebbcbbc2c"
       }
     },
     {
@@ -694,16 +694,16 @@
       "sizes": {
         "cover": 1407676,
         "book": 28753,
-        "sample": 5949048,
+        "sample": 5882635,
         "archive": 7802405,
         "course": 619084,
         "landing": 31202
       },
       "sha256": {
-        "book": "5eee4df098aa5e7eb37c1b523fb95a6c4ed9814e178bbcbeffb806b65d02c2d7",
-        "sample": "120cda98907ce605b9a67d7af76ca9a27b857a1f99f3183a93b361caec5318ac",
-        "course": "45b8f8f399973c5269ddb3ab5a44d7a8c46b0cee6c310caac54366a4c5e60d44",
-        "landing": "dce8398de064607d65f952d274ff11c6cbe3cc7c915e3080265b995979b36ac6"
+        "book": "d319fd741875e8cb15b750056d588103434871aeb3ec23ffbf2f6e0663697367",
+        "sample": "49f7c7ee95ecded53398e3cbe503b94c7c271ddd8bede66fcf8cf4539fb59b7d",
+        "course": "a81e1991c232891869e7ae3d71a93eb2f5fbe82b7d4ee60cf420102d505edf74",
+        "landing": "21f33c10d2148f4a9fe74cd080e79caae6fcb78b13be453f15fa44e961a86c66"
       }
     },
     {
@@ -744,16 +744,16 @@
       "sizes": {
         "cover": 1939283,
         "book": 49918,
-        "sample": 11145486,
+        "sample": 11143269,
         "archive": 18944296,
         "course": 1988948,
         "landing": 31347
       },
       "sha256": {
-        "book": "711a02c3a11a10394fb2e0d097a08c40923f744e9c31e23c51e495103c5610d7",
-        "sample": "163e075b68c10cafa7116fc0778d0337b5adc444a1f741dc288fdb951eb1a456",
-        "course": "3d04bc5db70a82c9f2c39fd930701e574c05c47cdf0049c9e0a7086969a87d73",
-        "landing": "79566b80784dc1aeaa51f1aca1640f8896d36417b1cd65b1c9b8e1980579cc3c"
+        "book": "e6aa2aa92a915eb8cdc4ee6772ae68476cdaab70b36575a6d0f67fe012853a72",
+        "sample": "9125990a9c9caf4c39df3cadf0743c6b66b619bc702aab57eebc24eeb33e741e",
+        "course": "ecb5d5d275b31ea09f79804538528b0591a1b7b6741150ff577600049af259cc",
+        "landing": "561bcc2df02cde4b68d33822396d78f9b816dc4f9c287981bcc464beddd3679b"
       }
     },
     {
@@ -800,10 +800,10 @@
         "landing": 28288
       },
       "sha256": {
-        "book": "3a6e51600f2502f4fffbffdfc3f176fb904b3cd06ca060c2f649be61a37cdedc",
-        "sample": "14324cb8fbcce6b05cf72e3ceee9cc8e8f087f3321aa6c82496f9e63295b629f",
-        "course": "0f06a40aba111e46b52e4b61d7a72257a6d3aeedd66bf62ed9fd992491b636ad",
-        "landing": "7d68662a5b0180e743d52ec1014129c71f5a0d8150929f6f197cdfa9ba849221"
+        "book": "b98a61a952e24eb771c57c65c8b2ec22d3588fd615ce89deb08722bd26b8ddcd",
+        "sample": "0ed258ac66cc4f6790bbdd5f61544bf8f81118b767d1b92ee8c0d83e90d0874f",
+        "course": "f1e64af5004c3b6bb695bb79dc3c6974cd4fc94c0dd6fa79502e62c56d4ff067",
+        "landing": "dfac2905d4cf0b9a45de8b9ea4b6505bf61b1740c69209b474256f502f2e1ffa"
       }
     },
     {
@@ -850,9 +850,9 @@
         "landing": 28408
       },
       "sha256": {
-        "book": "525e893e3f190faea31e21ebefc01a055e04abcf6aa84c09a89d9510dc3b211a",
-        "sample": "a8a1596df5267ff1a3587c32d8cd4c450073bebe864ce0da33c19aa1682cbf6b",
-        "course": "9b22e9087a84864e3173d9cc4de7869a20baa575fa120364fb88ab52f85b92fc",
+        "book": "3bab177a42e6d2a65523f32353a6fde18a5c456fc2820fbd88550ecd27b18761",
+        "sample": "9a4b18802f3367992b58cdb2ea96c0d633d8046d1089ed9336c0463e829f421c",
+        "course": "3cc25e17776d3e77d2b9431fbf8e4b69b7e948bfaffd9f757e8a2e1f11adb316",
         "landing": "0b0a336fa7aaaec052c7a2bac9888f065a8ee6086bbb4e6f788b157976c97b36"
       }
     },
@@ -897,13 +897,13 @@
         "sample": 17354896,
         "archive": 44163791,
         "course": 4764594,
-        "landing": 32083
+        "landing": 32086
       },
       "sha256": {
-        "book": "b3e6dcd2ffe2afe1d724de72242841efa30913ac05742e5197473174829e7b91",
-        "sample": "cbf472dc82734759957bc727e87a98687a6ea24580f127a33dc8d8c7fd7fbbc2",
-        "course": "21f2d2214829e327356a6392497123e7214338c88bbd1cc93a02428992606f19",
-        "landing": "9308752155a95fb0249c754ba93d9f8de63f5645db7a81f82a4b432b06ab5d44"
+        "book": "2ae767d6fcb421ae11317fcb1d6ddcff68d6ad684796587136b78def73f62cfb",
+        "sample": "893bf73541e73983afa04d43974e99f1e22718bdf1ba6e8826573159de6f00a6",
+        "course": "b7fcc1c7c08eb90d00b4274a0055e74a2ce0feeb650cbda9b85615b6ea0e4e2d",
+        "landing": "dfb1faed1a948ba4628cd05c3505c1080a7534b70fa012e67a189636a4dcd596"
       }
     }
   ],
