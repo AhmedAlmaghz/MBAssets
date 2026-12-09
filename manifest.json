@@ -1,7 +1,7 @@
 {
   "schema": "maghzbook.assets",
   "version": 1,
-  "generatedAt": "2026-12-09T03:56:51+00:00",
+  "generatedAt": "2026-12-09T17:46:33+00:00",
   "host": {
     "owner": "AhmedAlmaghz",
     "repo": "MBAssets",
@@ -602,9 +602,9 @@
         "landing": 32005
       },
       "sha256": {
-        "book": "a9fa9db813c1e8c646351ab2a28ea7d760c10594b0b6290f6fefc81453e27146",
+        "book": "2cad20d3ef903d31e3f2399def014928267983cd815aecb73f037fe842236951",
         "sample": "fc91a008d018219d8d351553d61b69c157df0cfe1cfb09e22300ad6398fa78d1",
-        "course": "e87c62b370f28f97adde7b08dfdb018b249370a02f662d1c0ab8bd910f4c2893",
+        "course": "74c88c0fe1d9df7499faa12ac81dd2d36780ec112a813c21d552da7c15f2db1c",
         "landing": "94afc7ff46970afb894cb597d0f3125d00f7bef0710ad6d3464edd5eed334b8b"
       }
     },
